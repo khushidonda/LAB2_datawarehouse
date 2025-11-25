@@ -1,0 +1,226 @@
+[2025-11-25T21:00:22.256+0000] {local_task_job_runner.py:120} INFO - ::group::Pre task execution logs
+[2025-11-25T21:00:22.267+0000] {taskinstance.py:2076} INFO - Dependencies all met for dep_context=non-requeueable deps ti=<TaskInstance: stock_price_etl.load_raw scheduled__2025-11-24T03:15:00+00:00 [queued]>
+[2025-11-25T21:00:22.271+0000] {taskinstance.py:2076} INFO - Dependencies all met for dep_context=requeueable deps ti=<TaskInstance: stock_price_etl.load_raw scheduled__2025-11-24T03:15:00+00:00 [queued]>
+[2025-11-25T21:00:22.271+0000] {taskinstance.py:2306} INFO - Starting attempt 1 of 1
+[2025-11-25T21:00:22.275+0000] {taskinstance.py:2330} INFO - Executing <Task(_PythonDecoratedOperator): load_raw> on 2025-11-24 03:15:00+00:00
+[2025-11-25T21:00:22.279+0000] {warnings.py:112} WARNING - /home/***/.local/lib/python3.12/site-packages/***/task/task_runner/standard_task_runner.py:61: DeprecationWarning: This process (pid=120) is multi-threaded, use of fork() may lead to deadlocks in the child.
+  pid = os.fork()
+
+[2025-11-25T21:00:22.279+0000] {standard_task_runner.py:63} INFO - Started process 124 to run task
+[2025-11-25T21:00:22.280+0000] {standard_task_runner.py:90} INFO - Running: ['***', 'tasks', 'run', 'stock_price_etl', 'load_raw', 'scheduled__2025-11-24T03:15:00+00:00', '--job-id', '21', '--raw', '--subdir', 'DAGS_FOLDER/stock_ingest.py', '--cfg-path', '/tmp/tmp8gnenxsu']
+[2025-11-25T21:00:22.281+0000] {standard_task_runner.py:91} INFO - Job 21: Subtask load_raw
+[2025-11-25T21:00:22.307+0000] {task_command.py:426} INFO - Running <TaskInstance: stock_price_etl.load_raw scheduled__2025-11-24T03:15:00+00:00 [running]> on host 47ccee2b3640
+[2025-11-25T21:00:22.353+0000] {taskinstance.py:2648} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='***' AIRFLOW_CTX_DAG_ID='stock_price_etl' AIRFLOW_CTX_TASK_ID='load_raw' AIRFLOW_CTX_EXECUTION_DATE='2025-11-24T03:15:00+00:00' AIRFLOW_CTX_TRY_NUMBER='1' AIRFLOW_CTX_DAG_RUN_ID='scheduled__2025-11-24T03:15:00+00:00'
+[2025-11-25T21:00:22.354+0000] {taskinstance.py:430} INFO - ::endgroup::
+[2025-11-25T21:00:22.358+0000] {base.py:84} INFO - Using connection ID 'snowflake_conn' for task execution.
+[2025-11-25T21:00:22.358+0000] {connection.py:370} INFO - Snowflake Connector for Python Version: 3.6.0, Python Version: 3.12.4, Platform: Linux-6.10.14-linuxkit-aarch64-with-glibc2.36
+[2025-11-25T21:00:22.364+0000] {taskinstance.py:441} INFO - ::group::Post task execution logs
+[2025-11-25T21:00:22.364+0000] {taskinstance.py:2905} ERROR - Task failed with exception
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/taskinstance.py", line 465, in _execute_task
+    result = _execute_callable(context=context, **execute_callable_kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/taskinstance.py", line 432, in _execute_callable
+    return execute_callable(context=context, **execute_callable_kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/baseoperator.py", line 401, in wrapper
+    return func(self, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/decorators/base.py", line 265, in execute
+    return_value = super().execute(context)
+                   ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/baseoperator.py", line 401, in wrapper
+    return func(self, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/operators/python.py", line 235, in execute
+    return_value = self.execute_callable()
+                   ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/operators/python.py", line 252, in execute_callable
+    return self.python_callable(*self.op_args, **self.op_kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/airflow/dags/stock_ingest.py", line 99, in load_raw
+    conn = get_snowflake_conn()
+           ^^^^^^^^^^^^^^^^^^^^
+  File "/opt/airflow/dags/stock_ingest.py", line 26, in get_snowflake_conn
+    return hook.get_conn()
+           ^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/providers/snowflake/hooks/snowflake.py", line 278, in get_conn
+    conn = connector.connect(**conn_config)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/snowflake/connector/__init__.py", line 54, in Connect
+    return SnowflakeConnection(**kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/snowflake/connector/connection.py", line 413, in __init__
+    self.connect(**kwargs)
+  File "/home/airflow/.local/lib/python3.12/site-packages/snowflake/connector/connection.py", line 667, in connect
+    self.__config(**kwargs)
+  File "/home/airflow/.local/lib/python3.12/site-packages/snowflake/connector/connection.py", line 1120, in __config
+    Error.errorhandler_wrapper(
+  File "/home/airflow/.local/lib/python3.12/site-packages/snowflake/connector/errors.py", line 290, in errorhandler_wrapper
+    handed_over = Error.hand_to_other_handler(
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/snowflake/connector/errors.py", line 348, in hand_to_other_handler
+    connection.errorhandler(connection, cursor, error_class, error_value)
+  File "/home/airflow/.local/lib/python3.12/site-packages/snowflake/connector/errors.py", line 221, in default_errorhandler
+    raise error_class(
+snowflake.connector.errors.ProgrammingError: 251005: 251005: User is empty
+[2025-11-25T21:00:22.367+0000] {taskinstance.py:1206} INFO - Marking task as FAILED. dag_id=stock_price_etl, task_id=load_raw, run_id=scheduled__2025-11-24T03:15:00+00:00, execution_date=20251124T031500, start_date=20251125T210022, end_date=20251125T210022
+[2025-11-25T21:00:22.370+0000] {standard_task_runner.py:110} ERROR - Failed to execute job 21 for task load_raw (251005: 251005: User is empty; 124)
+[2025-11-25T21:00:22.377+0000] {local_task_job_runner.py:240} INFO - Task exited with return code 1
+[2025-11-25T21:00:22.386+0000] {taskinstance.py:3503} INFO - 0 downstream tasks scheduled from follow-on schedule check
+[2025-11-25T21:00:22.387+0000] {local_task_job_runner.py:222} INFO - ::endgroup::
+[2025-11-25T21:16:14.082+0000] {local_task_job_runner.py:120} INFO - ::group::Pre task execution logs
+[2025-11-25T21:16:14.090+0000] {taskinstance.py:2076} INFO - Dependencies all met for dep_context=non-requeueable deps ti=<TaskInstance: stock_price_etl.load_raw scheduled__2025-11-24T03:15:00+00:00 [queued]>
+[2025-11-25T21:16:14.092+0000] {taskinstance.py:2076} INFO - Dependencies all met for dep_context=requeueable deps ti=<TaskInstance: stock_price_etl.load_raw scheduled__2025-11-24T03:15:00+00:00 [queued]>
+[2025-11-25T21:16:14.092+0000] {taskinstance.py:2306} INFO - Starting attempt 1 of 1
+[2025-11-25T21:16:14.096+0000] {taskinstance.py:2330} INFO - Executing <Task(_PythonDecoratedOperator): load_raw> on 2025-11-24 03:15:00+00:00
+[2025-11-25T21:16:14.100+0000] {warnings.py:112} WARNING - /home/***/.local/lib/python3.12/site-packages/***/task/task_runner/standard_task_runner.py:61: DeprecationWarning: This process (pid=263) is multi-threaded, use of fork() may lead to deadlocks in the child.
+  pid = os.fork()
+
+[2025-11-25T21:16:14.101+0000] {standard_task_runner.py:63} INFO - Started process 265 to run task
+[2025-11-25T21:16:14.101+0000] {standard_task_runner.py:90} INFO - Running: ['***', 'tasks', 'run', 'stock_price_etl', 'load_raw', 'scheduled__2025-11-24T03:15:00+00:00', '--job-id', '37', '--raw', '--subdir', 'DAGS_FOLDER/stock_ingest.py', '--cfg-path', '/tmp/tmpmd5okvdw']
+[2025-11-25T21:16:14.103+0000] {standard_task_runner.py:91} INFO - Job 37: Subtask load_raw
+[2025-11-25T21:16:14.120+0000] {task_command.py:426} INFO - Running <TaskInstance: stock_price_etl.load_raw scheduled__2025-11-24T03:15:00+00:00 [running]> on host 47ccee2b3640
+[2025-11-25T21:16:14.147+0000] {taskinstance.py:2648} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='***' AIRFLOW_CTX_DAG_ID='stock_price_etl' AIRFLOW_CTX_TASK_ID='load_raw' AIRFLOW_CTX_EXECUTION_DATE='2025-11-24T03:15:00+00:00' AIRFLOW_CTX_TRY_NUMBER='1' AIRFLOW_CTX_DAG_RUN_ID='scheduled__2025-11-24T03:15:00+00:00'
+[2025-11-25T21:16:14.148+0000] {taskinstance.py:430} INFO - ::endgroup::
+[2025-11-25T21:16:14.150+0000] {base.py:84} INFO - Using connection ID 'snowflake_conn' for task execution.
+[2025-11-25T21:16:14.151+0000] {connection.py:370} INFO - Snowflake Connector for Python Version: 3.6.0, Python Version: 3.12.4, Platform: Linux-6.10.14-linuxkit-aarch64-with-glibc2.36
+[2025-11-25T21:16:14.155+0000] {taskinstance.py:441} INFO - ::group::Post task execution logs
+[2025-11-25T21:16:14.155+0000] {taskinstance.py:2905} ERROR - Task failed with exception
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/taskinstance.py", line 465, in _execute_task
+    result = _execute_callable(context=context, **execute_callable_kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/taskinstance.py", line 432, in _execute_callable
+    return execute_callable(context=context, **execute_callable_kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/baseoperator.py", line 401, in wrapper
+    return func(self, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/decorators/base.py", line 265, in execute
+    return_value = super().execute(context)
+                   ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/baseoperator.py", line 401, in wrapper
+    return func(self, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/operators/python.py", line 235, in execute
+    return_value = self.execute_callable()
+                   ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/operators/python.py", line 252, in execute_callable
+    return self.python_callable(*self.op_args, **self.op_kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/airflow/dags/stock_ingest.py", line 102, in load_raw
+    conn = get_snowflake_conn()
+           ^^^^^^^^^^^^^^^^^^^^
+  File "/opt/airflow/dags/stock_ingest.py", line 29, in get_snowflake_conn
+    return hook.get_conn()
+           ^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/providers/snowflake/hooks/snowflake.py", line 278, in get_conn
+    conn = connector.connect(**conn_config)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/snowflake/connector/__init__.py", line 54, in Connect
+    return SnowflakeConnection(**kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/snowflake/connector/connection.py", line 413, in __init__
+    self.connect(**kwargs)
+  File "/home/airflow/.local/lib/python3.12/site-packages/snowflake/connector/connection.py", line 667, in connect
+    self.__config(**kwargs)
+  File "/home/airflow/.local/lib/python3.12/site-packages/snowflake/connector/connection.py", line 1120, in __config
+    Error.errorhandler_wrapper(
+  File "/home/airflow/.local/lib/python3.12/site-packages/snowflake/connector/errors.py", line 290, in errorhandler_wrapper
+    handed_over = Error.hand_to_other_handler(
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/snowflake/connector/errors.py", line 348, in hand_to_other_handler
+    connection.errorhandler(connection, cursor, error_class, error_value)
+  File "/home/airflow/.local/lib/python3.12/site-packages/snowflake/connector/errors.py", line 221, in default_errorhandler
+    raise error_class(
+snowflake.connector.errors.ProgrammingError: 251005: 251005: User is empty
+[2025-11-25T21:16:14.157+0000] {taskinstance.py:1206} INFO - Marking task as FAILED. dag_id=stock_price_etl, task_id=load_raw, run_id=scheduled__2025-11-24T03:15:00+00:00, execution_date=20251124T031500, start_date=20251125T211614, end_date=20251125T211614
+[2025-11-25T21:16:14.160+0000] {standard_task_runner.py:110} ERROR - Failed to execute job 37 for task load_raw (251005: 251005: User is empty; 265)
+[2025-11-25T21:16:14.200+0000] {local_task_job_runner.py:240} INFO - Task exited with return code 1
+[2025-11-25T21:16:14.209+0000] {taskinstance.py:3503} INFO - 0 downstream tasks scheduled from follow-on schedule check
+[2025-11-25T21:16:14.210+0000] {local_task_job_runner.py:222} INFO - ::endgroup::
+[2025-11-25T21:30:44.296+0000] {local_task_job_runner.py:120} INFO - ::group::Pre task execution logs
+[2025-11-25T21:30:44.305+0000] {taskinstance.py:2076} INFO - Dependencies all met for dep_context=non-requeueable deps ti=<TaskInstance: stock_price_etl.load_raw scheduled__2025-11-24T03:15:00+00:00 [queued]>
+[2025-11-25T21:30:44.307+0000] {taskinstance.py:2076} INFO - Dependencies all met for dep_context=requeueable deps ti=<TaskInstance: stock_price_etl.load_raw scheduled__2025-11-24T03:15:00+00:00 [queued]>
+[2025-11-25T21:30:44.307+0000] {taskinstance.py:2306} INFO - Starting attempt 1 of 1
+[2025-11-25T21:30:44.310+0000] {taskinstance.py:2330} INFO - Executing <Task(_PythonDecoratedOperator): load_raw> on 2025-11-24 03:15:00+00:00
+[2025-11-25T21:30:44.313+0000] {warnings.py:112} WARNING - /home/***/.local/lib/python3.12/site-packages/***/task/task_runner/standard_task_runner.py:61: DeprecationWarning: This process (pid=512) is multi-threaded, use of fork() may lead to deadlocks in the child.
+  pid = os.fork()
+
+[2025-11-25T21:30:44.314+0000] {standard_task_runner.py:63} INFO - Started process 514 to run task
+[2025-11-25T21:30:44.314+0000] {standard_task_runner.py:90} INFO - Running: ['***', 'tasks', 'run', 'stock_price_etl', 'load_raw', 'scheduled__2025-11-24T03:15:00+00:00', '--job-id', '55', '--raw', '--subdir', 'DAGS_FOLDER/stock_ingest.py', '--cfg-path', '/tmp/tmpo5p_8101']
+[2025-11-25T21:30:44.315+0000] {standard_task_runner.py:91} INFO - Job 55: Subtask load_raw
+[2025-11-25T21:30:44.331+0000] {task_command.py:426} INFO - Running <TaskInstance: stock_price_etl.load_raw scheduled__2025-11-24T03:15:00+00:00 [running]> on host 47ccee2b3640
+[2025-11-25T21:30:44.359+0000] {taskinstance.py:2648} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='***' AIRFLOW_CTX_DAG_ID='stock_price_etl' AIRFLOW_CTX_TASK_ID='load_raw' AIRFLOW_CTX_EXECUTION_DATE='2025-11-24T03:15:00+00:00' AIRFLOW_CTX_TRY_NUMBER='1' AIRFLOW_CTX_DAG_RUN_ID='scheduled__2025-11-24T03:15:00+00:00'
+[2025-11-25T21:30:44.360+0000] {taskinstance.py:430} INFO - ::endgroup::
+[2025-11-25T21:30:44.363+0000] {base.py:84} INFO - Using connection ID 'snowflake_conn' for task execution.
+[2025-11-25T21:30:44.363+0000] {connection.py:370} INFO - Snowflake Connector for Python Version: 3.6.0, Python Version: 3.12.4, Platform: Linux-6.10.14-linuxkit-aarch64-with-glibc2.36
+[2025-11-25T21:30:44.363+0000] {connection.py:1171} INFO - This connection is in OCSP Fail Open Mode. TLS Certificates would be checked for validity and revocation status. Any other Certificate Revocation related exceptions or OCSP Responder failures would be disregarded in favor of connectivity.
+[2025-11-25T21:30:45.056+0000] {cursor.py:1028} INFO - query: [BEGIN;]
+[2025-11-25T21:30:45.192+0000] {cursor.py:1041} INFO - query execution done
+[2025-11-25T21:30:45.193+0000] {cursor.py:1205} INFO - Number of results in first chunk: 1
+[2025-11-25T21:30:45.193+0000] {cursor.py:1028} INFO - query: [CREATE SCHEMA IF NOT EXISTS assignment3_kh.RAW;]
+[2025-11-25T21:30:45.368+0000] {cursor.py:1041} INFO - query execution done
+[2025-11-25T21:30:45.368+0000] {cursor.py:1205} INFO - Number of results in first chunk: 1
+[2025-11-25T21:30:45.369+0000] {cursor.py:1028} INFO - query: [CREATE TABLE IF NOT EXISTS assignment3_kh.RAW.STOCK_PRICES ( SYMBOL VARCHAR(20) ...]
+[2025-11-25T21:30:45.506+0000] {cursor.py:1041} INFO - query execution done
+[2025-11-25T21:30:45.507+0000] {cursor.py:1205} INFO - Number of results in first chunk: 1
+[2025-11-25T21:30:45.507+0000] {cursor.py:1028} INFO - query: [DELETE FROM assignment3_kh.RAW.STOCK_PRICES;]
+[2025-11-25T21:30:46.402+0000] {cursor.py:1041} INFO - query execution done
+[2025-11-25T21:30:46.410+0000] {cursor.py:1028} INFO - query: [INSERT INTO assignment3_kh.RAW.STOCK_PRICES (SYMBOL, DATE, OPEN, CLOSE, HIGH, LO...]
+[2025-11-25T21:30:46.911+0000] {cursor.py:1041} INFO - query execution done
+[2025-11-25T21:30:46.911+0000] {cursor.py:1028} INFO - query: [COMMIT;]
+[2025-11-25T21:30:47.320+0000] {cursor.py:1041} INFO - query execution done
+[2025-11-25T21:30:47.322+0000] {cursor.py:1205} INFO - Number of results in first chunk: 1
+[2025-11-25T21:30:47.322+0000] {logging_mixin.py:188} INFO - Loaded 256 rows into assignment3_kh.RAW.STOCK_PRICES
+[2025-11-25T21:30:47.323+0000] {connection.py:718} INFO - closed
+[2025-11-25T21:30:47.416+0000] {connection.py:724} INFO - No async queries seem to be running, deleting session
+[2025-11-25T21:30:47.605+0000] {python.py:237} INFO - Done. Returned value was: None
+[2025-11-25T21:30:47.606+0000] {taskinstance.py:441} INFO - ::group::Post task execution logs
+[2025-11-25T21:30:47.624+0000] {taskinstance.py:1206} INFO - Marking task as SUCCESS. dag_id=stock_price_etl, task_id=load_raw, run_id=scheduled__2025-11-24T03:15:00+00:00, execution_date=20251124T031500, start_date=20251125T213044, end_date=20251125T213047
+[2025-11-25T21:30:47.678+0000] {local_task_job_runner.py:240} INFO - Task exited with return code 0
+[2025-11-25T21:30:47.695+0000] {taskinstance.py:3503} INFO - 2 downstream tasks scheduled from follow-on schedule check
+[2025-11-25T21:30:47.696+0000] {local_task_job_runner.py:222} INFO - ::endgroup::
+[2025-11-25T21:54:48.576+0000] {local_task_job_runner.py:120} INFO - ::group::Pre task execution logs
+[2025-11-25T21:54:48.585+0000] {taskinstance.py:2076} INFO - Dependencies all met for dep_context=non-requeueable deps ti=<TaskInstance: stock_price_etl.load_raw scheduled__2025-11-24T03:15:00+00:00 [queued]>
+[2025-11-25T21:54:48.587+0000] {taskinstance.py:2076} INFO - Dependencies all met for dep_context=requeueable deps ti=<TaskInstance: stock_price_etl.load_raw scheduled__2025-11-24T03:15:00+00:00 [queued]>
+[2025-11-25T21:54:48.587+0000] {taskinstance.py:2306} INFO - Starting attempt 1 of 1
+[2025-11-25T21:54:48.590+0000] {taskinstance.py:2330} INFO - Executing <Task(_PythonDecoratedOperator): load_raw> on 2025-11-24 03:15:00+00:00
+[2025-11-25T21:54:48.593+0000] {warnings.py:112} WARNING - /home/***/.local/lib/python3.12/site-packages/***/task/task_runner/standard_task_runner.py:61: DeprecationWarning: This process (pid=1085) is multi-threaded, use of fork() may lead to deadlocks in the child.
+  pid = os.fork()
+
+[2025-11-25T21:54:48.594+0000] {standard_task_runner.py:63} INFO - Started process 1087 to run task
+[2025-11-25T21:54:48.594+0000] {standard_task_runner.py:90} INFO - Running: ['***', 'tasks', 'run', 'stock_price_etl', 'load_raw', 'scheduled__2025-11-24T03:15:00+00:00', '--job-id', '93', '--raw', '--subdir', 'DAGS_FOLDER/stock_ingest.py', '--cfg-path', '/tmp/tmplt06i0b_']
+[2025-11-25T21:54:48.595+0000] {standard_task_runner.py:91} INFO - Job 93: Subtask load_raw
+[2025-11-25T21:54:48.609+0000] {task_command.py:426} INFO - Running <TaskInstance: stock_price_etl.load_raw scheduled__2025-11-24T03:15:00+00:00 [running]> on host 47ccee2b3640
+[2025-11-25T21:54:48.636+0000] {taskinstance.py:2648} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='***' AIRFLOW_CTX_DAG_ID='stock_price_etl' AIRFLOW_CTX_TASK_ID='load_raw' AIRFLOW_CTX_EXECUTION_DATE='2025-11-24T03:15:00+00:00' AIRFLOW_CTX_TRY_NUMBER='1' AIRFLOW_CTX_DAG_RUN_ID='scheduled__2025-11-24T03:15:00+00:00'
+[2025-11-25T21:54:48.636+0000] {taskinstance.py:430} INFO - ::endgroup::
+[2025-11-25T21:54:48.639+0000] {base.py:84} INFO - Using connection ID 'snowflake_conn' for task execution.
+[2025-11-25T21:54:48.639+0000] {connection.py:370} INFO - Snowflake Connector for Python Version: 3.6.0, Python Version: 3.12.4, Platform: Linux-6.10.14-linuxkit-aarch64-with-glibc2.36
+[2025-11-25T21:54:48.640+0000] {connection.py:1171} INFO - This connection is in OCSP Fail Open Mode. TLS Certificates would be checked for validity and revocation status. Any other Certificate Revocation related exceptions or OCSP Responder failures would be disregarded in favor of connectivity.
+[2025-11-25T21:54:49.008+0000] {cursor.py:1028} INFO - query: [BEGIN;]
+[2025-11-25T21:54:49.149+0000] {cursor.py:1041} INFO - query execution done
+[2025-11-25T21:54:49.151+0000] {cursor.py:1205} INFO - Number of results in first chunk: 1
+[2025-11-25T21:54:49.151+0000] {cursor.py:1028} INFO - query: [CREATE SCHEMA IF NOT EXISTS assignment3_kh.RAW;]
+[2025-11-25T21:54:49.235+0000] {cursor.py:1041} INFO - query execution done
+[2025-11-25T21:54:49.236+0000] {cursor.py:1205} INFO - Number of results in first chunk: 1
+[2025-11-25T21:54:49.236+0000] {cursor.py:1028} INFO - query: [CREATE TABLE IF NOT EXISTS assignment3_kh.RAW.STOCK_PRICES ( SYMBOL VARCHAR(20) ...]
+[2025-11-25T21:54:49.343+0000] {cursor.py:1041} INFO - query execution done
+[2025-11-25T21:54:49.343+0000] {cursor.py:1205} INFO - Number of results in first chunk: 1
+[2025-11-25T21:54:49.343+0000] {cursor.py:1028} INFO - query: [DELETE FROM assignment3_kh.RAW.STOCK_PRICES;]
+[2025-11-25T21:54:49.895+0000] {cursor.py:1041} INFO - query execution done
+[2025-11-25T21:54:49.903+0000] {cursor.py:1028} INFO - query: [INSERT INTO assignment3_kh.RAW.STOCK_PRICES (SYMBOL, DATE, OPEN, CLOSE, HIGH, LO...]
+[2025-11-25T21:54:50.510+0000] {cursor.py:1041} INFO - query execution done
+[2025-11-25T21:54:50.512+0000] {cursor.py:1028} INFO - query: [COMMIT;]
+[2025-11-25T21:54:50.965+0000] {cursor.py:1041} INFO - query execution done
+[2025-11-25T21:54:50.967+0000] {cursor.py:1205} INFO - Number of results in first chunk: 1
+[2025-11-25T21:54:50.967+0000] {logging_mixin.py:188} INFO - Loaded 256 rows into assignment3_kh.RAW.STOCK_PRICES
+[2025-11-25T21:54:50.968+0000] {connection.py:718} INFO - closed
+[2025-11-25T21:54:51.021+0000] {connection.py:724} INFO - No async queries seem to be running, deleting session
+[2025-11-25T21:54:51.112+0000] {python.py:237} INFO - Done. Returned value was: None
+[2025-11-25T21:54:51.114+0000] {taskinstance.py:441} INFO - ::group::Post task execution logs
+[2025-11-25T21:54:51.127+0000] {taskinstance.py:1206} INFO - Marking task as SUCCESS. dag_id=stock_price_etl, task_id=load_raw, run_id=scheduled__2025-11-24T03:15:00+00:00, execution_date=20251124T031500, start_date=20251125T215448, end_date=20251125T215451
+[2025-11-25T21:54:51.145+0000] {local_task_job_runner.py:240} INFO - Task exited with return code 0
+[2025-11-25T21:54:51.160+0000] {taskinstance.py:3503} INFO - 2 downstream tasks scheduled from follow-on schedule check
+[2025-11-25T21:54:51.161+0000] {local_task_job_runner.py:222} INFO - ::endgroup::

@@ -1,0 +1,42 @@
+[2025-11-25T21:18:37.139+0000] {local_task_job_runner.py:120} INFO - ::group::Pre task execution logs
+[2025-11-25T21:18:37.146+0000] {taskinstance.py:2076} INFO - Dependencies all met for dep_context=non-requeueable deps ti=<TaskInstance: stock_price_etl.load_raw manual__2025-11-25T21:18:33.358754+00:00 [queued]>
+[2025-11-25T21:18:37.149+0000] {taskinstance.py:2076} INFO - Dependencies all met for dep_context=requeueable deps ti=<TaskInstance: stock_price_etl.load_raw manual__2025-11-25T21:18:33.358754+00:00 [queued]>
+[2025-11-25T21:18:37.149+0000] {taskinstance.py:2306} INFO - Starting attempt 1 of 1
+[2025-11-25T21:18:37.153+0000] {taskinstance.py:2330} INFO - Executing <Task(_PythonDecoratedOperator): load_raw> on 2025-11-25 21:18:33.358754+00:00
+[2025-11-25T21:18:37.155+0000] {warnings.py:112} WARNING - /home/***/.local/lib/python3.12/site-packages/***/task/task_runner/standard_task_runner.py:61: DeprecationWarning: This process (pid=307) is multi-threaded, use of fork() may lead to deadlocks in the child.
+  pid = os.fork()
+
+[2025-11-25T21:18:37.156+0000] {standard_task_runner.py:63} INFO - Started process 309 to run task
+[2025-11-25T21:18:37.156+0000] {standard_task_runner.py:90} INFO - Running: ['***', 'tasks', 'run', 'stock_price_etl', 'load_raw', 'manual__2025-11-25T21:18:33.358754+00:00', '--job-id', '40', '--raw', '--subdir', 'DAGS_FOLDER/stock_ingest.py', '--cfg-path', '/tmp/tmpqvbdtqgz']
+[2025-11-25T21:18:37.157+0000] {standard_task_runner.py:91} INFO - Job 40: Subtask load_raw
+[2025-11-25T21:18:37.171+0000] {task_command.py:426} INFO - Running <TaskInstance: stock_price_etl.load_raw manual__2025-11-25T21:18:33.358754+00:00 [running]> on host 47ccee2b3640
+[2025-11-25T21:18:37.197+0000] {taskinstance.py:2648} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='***' AIRFLOW_CTX_DAG_ID='stock_price_etl' AIRFLOW_CTX_TASK_ID='load_raw' AIRFLOW_CTX_EXECUTION_DATE='2025-11-25T21:18:33.358754+00:00' AIRFLOW_CTX_TRY_NUMBER='1' AIRFLOW_CTX_DAG_RUN_ID='manual__2025-11-25T21:18:33.358754+00:00'
+[2025-11-25T21:18:37.198+0000] {taskinstance.py:430} INFO - ::endgroup::
+[2025-11-25T21:18:37.200+0000] {base.py:84} INFO - Using connection ID 'snowflake_conn' for task execution.
+[2025-11-25T21:18:37.201+0000] {connection.py:370} INFO - Snowflake Connector for Python Version: 3.6.0, Python Version: 3.12.4, Platform: Linux-6.10.14-linuxkit-aarch64-with-glibc2.36
+[2025-11-25T21:18:37.201+0000] {connection.py:1171} INFO - This connection is in OCSP Fail Open Mode. TLS Certificates would be checked for validity and revocation status. Any other Certificate Revocation related exceptions or OCSP Responder failures would be disregarded in favor of connectivity.
+[2025-11-25T21:18:38.746+0000] {cursor.py:1028} INFO - query: [BEGIN;]
+[2025-11-25T21:18:38.904+0000] {cursor.py:1041} INFO - query execution done
+[2025-11-25T21:18:38.905+0000] {cursor.py:1205} INFO - Number of results in first chunk: 1
+[2025-11-25T21:18:38.905+0000] {cursor.py:1028} INFO - query: [CREATE SCHEMA IF NOT EXISTS assignment3_kh.RAW;]
+[2025-11-25T21:18:39.030+0000] {cursor.py:1041} INFO - query execution done
+[2025-11-25T21:18:39.030+0000] {cursor.py:1205} INFO - Number of results in first chunk: 1
+[2025-11-25T21:18:39.030+0000] {cursor.py:1028} INFO - query: [CREATE TABLE IF NOT EXISTS assignment3_kh.RAW.STOCK_PRICE ( SYMBOL VARCHAR(20) N...]
+[2025-11-25T21:18:39.306+0000] {cursor.py:1041} INFO - query execution done
+[2025-11-25T21:18:39.306+0000] {cursor.py:1205} INFO - Number of results in first chunk: 1
+[2025-11-25T21:18:39.306+0000] {cursor.py:1028} INFO - query: [DELETE FROM assignment3_kh.RAW.STOCK_PRICE;]
+[2025-11-25T21:18:40.366+0000] {cursor.py:1041} INFO - query execution done
+[2025-11-25T21:18:40.368+0000] {cursor.py:1028} INFO - query: [INSERT INTO assignment3_kh.RAW.STOCK_PRICE (SYMBOL, DATE, OPEN, CLOSE, HIGH, LOW...]
+[2025-11-25T21:18:40.961+0000] {cursor.py:1041} INFO - query execution done
+[2025-11-25T21:18:40.962+0000] {cursor.py:1028} INFO - query: [COMMIT;]
+[2025-11-25T21:18:41.072+0000] {cursor.py:1041} INFO - query execution done
+[2025-11-25T21:18:41.073+0000] {cursor.py:1205} INFO - Number of results in first chunk: 1
+[2025-11-25T21:18:41.074+0000] {logging_mixin.py:188} INFO - Loaded 256 rows into assignment3_kh.RAW.STOCK_PRICE
+[2025-11-25T21:18:41.076+0000] {connection.py:718} INFO - closed
+[2025-11-25T21:18:41.128+0000] {connection.py:724} INFO - No async queries seem to be running, deleting session
+[2025-11-25T21:18:41.201+0000] {python.py:237} INFO - Done. Returned value was: None
+[2025-11-25T21:18:41.202+0000] {taskinstance.py:441} INFO - ::group::Post task execution logs
+[2025-11-25T21:18:41.211+0000] {taskinstance.py:1206} INFO - Marking task as SUCCESS. dag_id=stock_price_etl, task_id=load_raw, run_id=manual__2025-11-25T21:18:33.358754+00:00, execution_date=20251125T211833, start_date=20251125T211837, end_date=20251125T211841
+[2025-11-25T21:18:41.255+0000] {local_task_job_runner.py:240} INFO - Task exited with return code 0
+[2025-11-25T21:18:41.271+0000] {taskinstance.py:3503} INFO - 2 downstream tasks scheduled from follow-on schedule check
+[2025-11-25T21:18:41.271+0000] {local_task_job_runner.py:222} INFO - ::endgroup::

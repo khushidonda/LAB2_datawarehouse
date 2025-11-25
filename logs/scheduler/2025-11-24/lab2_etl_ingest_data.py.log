@@ -1,0 +1,127 @@
+[2025-11-24T20:02:50.267+0000] {processor.py:186} INFO - Started process (PID=1089) to work on /opt/airflow/dags/lab2_etl_ingest_data.py
+[2025-11-24T20:02:50.268+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/lab2_etl_ingest_data.py for tasks to queue
+[2025-11-24T20:02:50.272+0000] {logging_mixin.py:190} INFO - [2025-11-24T20:02:50.271+0000] {dagbag.py:587} INFO - Filling up the DagBag from /opt/airflow/dags/lab2_etl_ingest_data.py
+[2025-11-24T20:02:50.593+0000] {processor.py:925} INFO - DAG(s) 'lab2_etl_stock_ingest_yf' retrieved from /opt/airflow/dags/lab2_etl_ingest_data.py
+[2025-11-24T20:02:50.630+0000] {logging_mixin.py:190} INFO - [2025-11-24T20:02:50.630+0000] {override.py:1900} INFO - Created Permission View: can delete on DAG:lab2_etl_stock_ingest_yf
+[2025-11-24T20:02:50.633+0000] {logging_mixin.py:190} INFO - [2025-11-24T20:02:50.632+0000] {override.py:1900} INFO - Created Permission View: can edit on DAG:lab2_etl_stock_ingest_yf
+[2025-11-24T20:02:50.634+0000] {logging_mixin.py:190} INFO - [2025-11-24T20:02:50.634+0000] {override.py:1900} INFO - Created Permission View: can read on DAG:lab2_etl_stock_ingest_yf
+[2025-11-24T20:02:50.635+0000] {logging_mixin.py:190} INFO - [2025-11-24T20:02:50.635+0000] {override.py:1900} INFO - Created Permission View: can create on DAG Run:lab2_etl_stock_ingest_yf
+[2025-11-24T20:02:50.636+0000] {logging_mixin.py:190} INFO - [2025-11-24T20:02:50.636+0000] {override.py:1900} INFO - Created Permission View: can delete on DAG Run:lab2_etl_stock_ingest_yf
+[2025-11-24T20:02:50.637+0000] {logging_mixin.py:190} INFO - [2025-11-24T20:02:50.637+0000] {override.py:1900} INFO - Created Permission View: menu access on DAG Run:lab2_etl_stock_ingest_yf
+[2025-11-24T20:02:50.639+0000] {logging_mixin.py:190} INFO - [2025-11-24T20:02:50.639+0000] {override.py:1900} INFO - Created Permission View: can read on DAG Run:lab2_etl_stock_ingest_yf
+[2025-11-24T20:02:50.639+0000] {logging_mixin.py:190} INFO - [2025-11-24T20:02:50.639+0000] {dag.py:3229} INFO - Sync 1 DAGs
+[2025-11-24T20:02:50.643+0000] {logging_mixin.py:190} INFO - [2025-11-24T20:02:50.643+0000] {dag.py:3252} INFO - Creating ORM DAG for lab2_etl_stock_ingest_yf
+[2025-11-24T20:02:50.646+0000] {logging_mixin.py:190} INFO - [2025-11-24T20:02:50.646+0000] {dag.py:4156} INFO - Setting next_dagrun for lab2_etl_stock_ingest_yf to 2025-11-23 02:15:00+00:00, run_after=2025-11-24 02:15:00+00:00
+[2025-11-24T20:02:50.654+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/lab2_etl_ingest_data.py took 0.396 seconds
+[2025-11-24T20:03:20.718+0000] {processor.py:186} INFO - Started process (PID=1125) to work on /opt/airflow/dags/lab2_etl_ingest_data.py
+[2025-11-24T20:03:20.719+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/lab2_etl_ingest_data.py for tasks to queue
+[2025-11-24T20:03:20.721+0000] {logging_mixin.py:190} INFO - [2025-11-24T20:03:20.721+0000] {dagbag.py:587} INFO - Filling up the DagBag from /opt/airflow/dags/lab2_etl_ingest_data.py
+[2025-11-24T20:03:20.927+0000] {processor.py:925} INFO - DAG(s) 'lab2_etl_stock_ingest_yf' retrieved from /opt/airflow/dags/lab2_etl_ingest_data.py
+[2025-11-24T20:03:20.934+0000] {logging_mixin.py:190} INFO - [2025-11-24T20:03:20.934+0000] {dag.py:3229} INFO - Sync 1 DAGs
+[2025-11-24T20:03:20.941+0000] {logging_mixin.py:190} INFO - [2025-11-24T20:03:20.941+0000] {dag.py:4156} INFO - Setting next_dagrun for lab2_etl_stock_ingest_yf to 2025-11-23 02:15:00+00:00, run_after=2025-11-24 02:15:00+00:00
+[2025-11-24T20:03:20.946+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/lab2_etl_ingest_data.py took 0.234 seconds
+[2025-11-24T20:03:51.376+0000] {processor.py:186} INFO - Started process (PID=1166) to work on /opt/airflow/dags/lab2_etl_ingest_data.py
+[2025-11-24T20:03:51.377+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/lab2_etl_ingest_data.py for tasks to queue
+[2025-11-24T20:03:51.378+0000] {logging_mixin.py:190} INFO - [2025-11-24T20:03:51.378+0000] {dagbag.py:587} INFO - Filling up the DagBag from /opt/airflow/dags/lab2_etl_ingest_data.py
+[2025-11-24T20:03:51.713+0000] {processor.py:925} INFO - DAG(s) 'lab2_etl_stock_ingest_yf' retrieved from /opt/airflow/dags/lab2_etl_ingest_data.py
+[2025-11-24T20:03:51.720+0000] {logging_mixin.py:190} INFO - [2025-11-24T20:03:51.720+0000] {dag.py:3229} INFO - Sync 1 DAGs
+[2025-11-24T20:03:51.727+0000] {logging_mixin.py:190} INFO - [2025-11-24T20:03:51.727+0000] {dag.py:4156} INFO - Setting next_dagrun for lab2_etl_stock_ingest_yf to 2025-11-24 02:15:00+00:00, run_after=2025-11-25 02:15:00+00:00
+[2025-11-24T20:03:51.732+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/lab2_etl_ingest_data.py took 0.365 seconds
+[2025-11-24T20:04:22.056+0000] {processor.py:186} INFO - Started process (PID=1268) to work on /opt/airflow/dags/lab2_etl_ingest_data.py
+[2025-11-24T20:04:22.058+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/lab2_etl_ingest_data.py for tasks to queue
+[2025-11-24T20:04:22.060+0000] {logging_mixin.py:190} INFO - [2025-11-24T20:04:22.060+0000] {dagbag.py:587} INFO - Filling up the DagBag from /opt/airflow/dags/lab2_etl_ingest_data.py
+[2025-11-24T20:04:22.365+0000] {processor.py:925} INFO - DAG(s) 'lab2_etl_stock_ingest_yf' retrieved from /opt/airflow/dags/lab2_etl_ingest_data.py
+[2025-11-24T20:04:22.373+0000] {logging_mixin.py:190} INFO - [2025-11-24T20:04:22.373+0000] {dag.py:3229} INFO - Sync 1 DAGs
+[2025-11-24T20:04:22.380+0000] {logging_mixin.py:190} INFO - [2025-11-24T20:04:22.380+0000] {dag.py:4156} INFO - Setting next_dagrun for lab2_etl_stock_ingest_yf to 2025-11-24 02:15:00+00:00, run_after=2025-11-25 02:15:00+00:00
+[2025-11-24T20:04:22.385+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/lab2_etl_ingest_data.py took 0.336 seconds
+[2025-11-24T20:04:52.548+0000] {processor.py:186} INFO - Started process (PID=1304) to work on /opt/airflow/dags/lab2_etl_ingest_data.py
+[2025-11-24T20:04:52.549+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/lab2_etl_ingest_data.py for tasks to queue
+[2025-11-24T20:04:52.551+0000] {logging_mixin.py:190} INFO - [2025-11-24T20:04:52.551+0000] {dagbag.py:587} INFO - Filling up the DagBag from /opt/airflow/dags/lab2_etl_ingest_data.py
+[2025-11-24T20:04:52.826+0000] {processor.py:925} INFO - DAG(s) 'lab2_etl_stock_ingest_yf' retrieved from /opt/airflow/dags/lab2_etl_ingest_data.py
+[2025-11-24T20:04:52.834+0000] {logging_mixin.py:190} INFO - [2025-11-24T20:04:52.833+0000] {dag.py:3229} INFO - Sync 1 DAGs
+[2025-11-24T20:04:52.841+0000] {logging_mixin.py:190} INFO - [2025-11-24T20:04:52.840+0000] {dag.py:4156} INFO - Setting next_dagrun for lab2_etl_stock_ingest_yf to 2025-11-24 02:15:00+00:00, run_after=2025-11-25 02:15:00+00:00
+[2025-11-24T20:04:52.846+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/lab2_etl_ingest_data.py took 0.302 seconds
+[2025-11-24T20:05:22.997+0000] {processor.py:186} INFO - Started process (PID=1350) to work on /opt/airflow/dags/lab2_etl_ingest_data.py
+[2025-11-24T20:05:22.999+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/lab2_etl_ingest_data.py for tasks to queue
+[2025-11-24T20:05:23.001+0000] {logging_mixin.py:190} INFO - [2025-11-24T20:05:23.001+0000] {dagbag.py:587} INFO - Filling up the DagBag from /opt/airflow/dags/lab2_etl_ingest_data.py
+[2025-11-24T20:05:23.268+0000] {processor.py:925} INFO - DAG(s) 'lab2_etl_stock_ingest_yf' retrieved from /opt/airflow/dags/lab2_etl_ingest_data.py
+[2025-11-24T20:05:23.276+0000] {logging_mixin.py:190} INFO - [2025-11-24T20:05:23.276+0000] {dag.py:3229} INFO - Sync 1 DAGs
+[2025-11-24T20:05:23.283+0000] {logging_mixin.py:190} INFO - [2025-11-24T20:05:23.283+0000] {dag.py:4156} INFO - Setting next_dagrun for lab2_etl_stock_ingest_yf to 2025-11-24 02:15:00+00:00, run_after=2025-11-25 02:15:00+00:00
+[2025-11-24T20:05:23.288+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/lab2_etl_ingest_data.py took 0.299 seconds
+[2025-11-24T20:05:53.507+0000] {processor.py:186} INFO - Started process (PID=1386) to work on /opt/airflow/dags/lab2_etl_ingest_data.py
+[2025-11-24T20:05:53.509+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/lab2_etl_ingest_data.py for tasks to queue
+[2025-11-24T20:05:53.511+0000] {logging_mixin.py:190} INFO - [2025-11-24T20:05:53.511+0000] {dagbag.py:587} INFO - Filling up the DagBag from /opt/airflow/dags/lab2_etl_ingest_data.py
+[2025-11-24T20:05:53.869+0000] {processor.py:925} INFO - DAG(s) 'lab2_etl_stock_ingest_yf' retrieved from /opt/airflow/dags/lab2_etl_ingest_data.py
+[2025-11-24T20:05:53.878+0000] {logging_mixin.py:190} INFO - [2025-11-24T20:05:53.878+0000] {dag.py:3229} INFO - Sync 1 DAGs
+[2025-11-24T20:05:53.888+0000] {logging_mixin.py:190} INFO - [2025-11-24T20:05:53.888+0000] {dag.py:4156} INFO - Setting next_dagrun for lab2_etl_stock_ingest_yf to 2025-11-24 02:15:00+00:00, run_after=2025-11-25 02:15:00+00:00
+[2025-11-24T20:05:53.895+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/lab2_etl_ingest_data.py took 0.394 seconds
+[2025-11-24T20:06:24.229+0000] {processor.py:186} INFO - Started process (PID=1422) to work on /opt/airflow/dags/lab2_etl_ingest_data.py
+[2025-11-24T20:06:24.231+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/lab2_etl_ingest_data.py for tasks to queue
+[2025-11-24T20:06:24.233+0000] {logging_mixin.py:190} INFO - [2025-11-24T20:06:24.233+0000] {dagbag.py:587} INFO - Filling up the DagBag from /opt/airflow/dags/lab2_etl_ingest_data.py
+[2025-11-24T20:06:24.544+0000] {processor.py:925} INFO - DAG(s) 'lab2_etl_stock_ingest_yf' retrieved from /opt/airflow/dags/lab2_etl_ingest_data.py
+[2025-11-24T20:06:24.553+0000] {logging_mixin.py:190} INFO - [2025-11-24T20:06:24.553+0000] {dag.py:3229} INFO - Sync 1 DAGs
+[2025-11-24T20:06:24.560+0000] {logging_mixin.py:190} INFO - [2025-11-24T20:06:24.560+0000] {dag.py:4156} INFO - Setting next_dagrun for lab2_etl_stock_ingest_yf to 2025-11-24 02:15:00+00:00, run_after=2025-11-25 02:15:00+00:00
+[2025-11-24T20:06:24.565+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/lab2_etl_ingest_data.py took 0.345 seconds
+[2025-11-24T20:06:54.853+0000] {processor.py:186} INFO - Started process (PID=1458) to work on /opt/airflow/dags/lab2_etl_ingest_data.py
+[2025-11-24T20:06:54.859+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/lab2_etl_ingest_data.py for tasks to queue
+[2025-11-24T20:06:54.863+0000] {logging_mixin.py:190} INFO - [2025-11-24T20:06:54.863+0000] {dagbag.py:587} INFO - Filling up the DagBag from /opt/airflow/dags/lab2_etl_ingest_data.py
+[2025-11-24T20:06:55.176+0000] {processor.py:925} INFO - DAG(s) 'lab2_etl_stock_ingest_yf' retrieved from /opt/airflow/dags/lab2_etl_ingest_data.py
+[2025-11-24T20:06:55.185+0000] {logging_mixin.py:190} INFO - [2025-11-24T20:06:55.184+0000] {dag.py:3229} INFO - Sync 1 DAGs
+[2025-11-24T20:06:55.192+0000] {logging_mixin.py:190} INFO - [2025-11-24T20:06:55.192+0000] {dag.py:4156} INFO - Setting next_dagrun for lab2_etl_stock_ingest_yf to 2025-11-24 02:15:00+00:00, run_after=2025-11-25 02:15:00+00:00
+[2025-11-24T20:06:55.198+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/lab2_etl_ingest_data.py took 0.354 seconds
+[2025-11-24T20:07:25.345+0000] {processor.py:186} INFO - Started process (PID=1494) to work on /opt/airflow/dags/lab2_etl_ingest_data.py
+[2025-11-24T20:07:25.348+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/lab2_etl_ingest_data.py for tasks to queue
+[2025-11-24T20:07:25.353+0000] {logging_mixin.py:190} INFO - [2025-11-24T20:07:25.353+0000] {dagbag.py:587} INFO - Filling up the DagBag from /opt/airflow/dags/lab2_etl_ingest_data.py
+[2025-11-24T20:07:25.641+0000] {processor.py:925} INFO - DAG(s) 'lab2_etl_stock_ingest_yf' retrieved from /opt/airflow/dags/lab2_etl_ingest_data.py
+[2025-11-24T20:07:25.649+0000] {logging_mixin.py:190} INFO - [2025-11-24T20:07:25.649+0000] {dag.py:3229} INFO - Sync 1 DAGs
+[2025-11-24T20:07:25.656+0000] {logging_mixin.py:190} INFO - [2025-11-24T20:07:25.656+0000] {dag.py:4156} INFO - Setting next_dagrun for lab2_etl_stock_ingest_yf to 2025-11-24 02:15:00+00:00, run_after=2025-11-25 02:15:00+00:00
+[2025-11-24T20:07:25.661+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/lab2_etl_ingest_data.py took 0.324 seconds
+[2025-11-24T20:07:55.862+0000] {processor.py:186} INFO - Started process (PID=1530) to work on /opt/airflow/dags/lab2_etl_ingest_data.py
+[2025-11-24T20:07:55.864+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/lab2_etl_ingest_data.py for tasks to queue
+[2025-11-24T20:07:55.866+0000] {logging_mixin.py:190} INFO - [2025-11-24T20:07:55.866+0000] {dagbag.py:587} INFO - Filling up the DagBag from /opt/airflow/dags/lab2_etl_ingest_data.py
+[2025-11-24T20:07:56.143+0000] {processor.py:925} INFO - DAG(s) 'lab2_etl_stock_ingest_yf' retrieved from /opt/airflow/dags/lab2_etl_ingest_data.py
+[2025-11-24T20:07:56.151+0000] {logging_mixin.py:190} INFO - [2025-11-24T20:07:56.151+0000] {dag.py:3229} INFO - Sync 1 DAGs
+[2025-11-24T20:07:56.159+0000] {logging_mixin.py:190} INFO - [2025-11-24T20:07:56.158+0000] {dag.py:4156} INFO - Setting next_dagrun for lab2_etl_stock_ingest_yf to 2025-11-24 02:15:00+00:00, run_after=2025-11-25 02:15:00+00:00
+[2025-11-24T20:07:56.164+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/lab2_etl_ingest_data.py took 0.306 seconds
+[2025-11-24T20:08:26.353+0000] {processor.py:186} INFO - Started process (PID=1566) to work on /opt/airflow/dags/lab2_etl_ingest_data.py
+[2025-11-24T20:08:26.356+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/lab2_etl_ingest_data.py for tasks to queue
+[2025-11-24T20:08:26.360+0000] {logging_mixin.py:190} INFO - [2025-11-24T20:08:26.359+0000] {dagbag.py:587} INFO - Filling up the DagBag from /opt/airflow/dags/lab2_etl_ingest_data.py
+[2025-11-24T20:08:26.635+0000] {processor.py:925} INFO - DAG(s) 'lab2_etl_stock_ingest_yf' retrieved from /opt/airflow/dags/lab2_etl_ingest_data.py
+[2025-11-24T20:08:26.643+0000] {logging_mixin.py:190} INFO - [2025-11-24T20:08:26.643+0000] {dag.py:3229} INFO - Sync 1 DAGs
+[2025-11-24T20:08:26.652+0000] {logging_mixin.py:190} INFO - [2025-11-24T20:08:26.652+0000] {dag.py:4156} INFO - Setting next_dagrun for lab2_etl_stock_ingest_yf to 2025-11-24 02:15:00+00:00, run_after=2025-11-25 02:15:00+00:00
+[2025-11-24T20:08:26.657+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/lab2_etl_ingest_data.py took 0.314 seconds
+[2025-11-24T20:08:57.038+0000] {processor.py:186} INFO - Started process (PID=1602) to work on /opt/airflow/dags/lab2_etl_ingest_data.py
+[2025-11-24T20:08:57.039+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/lab2_etl_ingest_data.py for tasks to queue
+[2025-11-24T20:08:57.041+0000] {logging_mixin.py:190} INFO - [2025-11-24T20:08:57.041+0000] {dagbag.py:587} INFO - Filling up the DagBag from /opt/airflow/dags/lab2_etl_ingest_data.py
+[2025-11-24T20:08:57.244+0000] {processor.py:925} INFO - DAG(s) 'lab2_etl_stock_ingest_yf' retrieved from /opt/airflow/dags/lab2_etl_ingest_data.py
+[2025-11-24T20:08:57.251+0000] {logging_mixin.py:190} INFO - [2025-11-24T20:08:57.250+0000] {dag.py:3229} INFO - Sync 1 DAGs
+[2025-11-24T20:08:57.257+0000] {logging_mixin.py:190} INFO - [2025-11-24T20:08:57.257+0000] {dag.py:4156} INFO - Setting next_dagrun for lab2_etl_stock_ingest_yf to 2025-11-24 02:15:00+00:00, run_after=2025-11-25 02:15:00+00:00
+[2025-11-24T20:08:57.262+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/lab2_etl_ingest_data.py took 0.229 seconds
+[2025-11-24T20:09:27.496+0000] {processor.py:186} INFO - Started process (PID=1638) to work on /opt/airflow/dags/lab2_etl_ingest_data.py
+[2025-11-24T20:09:27.497+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/lab2_etl_ingest_data.py for tasks to queue
+[2025-11-24T20:09:27.499+0000] {logging_mixin.py:190} INFO - [2025-11-24T20:09:27.499+0000] {dagbag.py:587} INFO - Filling up the DagBag from /opt/airflow/dags/lab2_etl_ingest_data.py
+[2025-11-24T20:09:27.741+0000] {processor.py:925} INFO - DAG(s) 'lab2_etl_stock_ingest_yf' retrieved from /opt/airflow/dags/lab2_etl_ingest_data.py
+[2025-11-24T20:09:27.748+0000] {logging_mixin.py:190} INFO - [2025-11-24T20:09:27.748+0000] {dag.py:3229} INFO - Sync 1 DAGs
+[2025-11-24T20:09:27.755+0000] {logging_mixin.py:190} INFO - [2025-11-24T20:09:27.755+0000] {dag.py:4156} INFO - Setting next_dagrun for lab2_etl_stock_ingest_yf to 2025-11-24 02:15:00+00:00, run_after=2025-11-25 02:15:00+00:00
+[2025-11-24T20:09:27.760+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/lab2_etl_ingest_data.py took 0.270 seconds
+[2025-11-24T20:09:58.213+0000] {processor.py:186} INFO - Started process (PID=1674) to work on /opt/airflow/dags/lab2_etl_ingest_data.py
+[2025-11-24T20:09:58.214+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/lab2_etl_ingest_data.py for tasks to queue
+[2025-11-24T20:09:58.217+0000] {logging_mixin.py:190} INFO - [2025-11-24T20:09:58.217+0000] {dagbag.py:587} INFO - Filling up the DagBag from /opt/airflow/dags/lab2_etl_ingest_data.py
+[2025-11-24T20:09:58.425+0000] {processor.py:925} INFO - DAG(s) 'lab2_etl_stock_ingest_yf' retrieved from /opt/airflow/dags/lab2_etl_ingest_data.py
+[2025-11-24T20:09:58.432+0000] {logging_mixin.py:190} INFO - [2025-11-24T20:09:58.431+0000] {dag.py:3229} INFO - Sync 1 DAGs
+[2025-11-24T20:09:58.438+0000] {logging_mixin.py:190} INFO - [2025-11-24T20:09:58.438+0000] {dag.py:4156} INFO - Setting next_dagrun for lab2_etl_stock_ingest_yf to 2025-11-24 02:15:00+00:00, run_after=2025-11-25 02:15:00+00:00
+[2025-11-24T20:09:58.442+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/lab2_etl_ingest_data.py took 0.235 seconds
+[2025-11-24T20:10:28.683+0000] {processor.py:186} INFO - Started process (PID=1710) to work on /opt/airflow/dags/lab2_etl_ingest_data.py
+[2025-11-24T20:10:28.685+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/lab2_etl_ingest_data.py for tasks to queue
+[2025-11-24T20:10:28.687+0000] {logging_mixin.py:190} INFO - [2025-11-24T20:10:28.687+0000] {dagbag.py:587} INFO - Filling up the DagBag from /opt/airflow/dags/lab2_etl_ingest_data.py
+[2025-11-24T20:10:28.889+0000] {processor.py:925} INFO - DAG(s) 'lab2_etl_stock_ingest_yf' retrieved from /opt/airflow/dags/lab2_etl_ingest_data.py
+[2025-11-24T20:10:28.895+0000] {logging_mixin.py:190} INFO - [2025-11-24T20:10:28.895+0000] {dag.py:3229} INFO - Sync 1 DAGs
+[2025-11-24T20:10:28.902+0000] {logging_mixin.py:190} INFO - [2025-11-24T20:10:28.901+0000] {dag.py:4156} INFO - Setting next_dagrun for lab2_etl_stock_ingest_yf to 2025-11-24 02:15:00+00:00, run_after=2025-11-25 02:15:00+00:00
+[2025-11-24T20:10:28.907+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/lab2_etl_ingest_data.py took 0.229 seconds
+[2025-11-24T20:10:59.199+0000] {processor.py:186} INFO - Started process (PID=1746) to work on /opt/airflow/dags/lab2_etl_ingest_data.py
+[2025-11-24T20:10:59.200+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/lab2_etl_ingest_data.py for tasks to queue
+[2025-11-24T20:10:59.203+0000] {logging_mixin.py:190} INFO - [2025-11-24T20:10:59.202+0000] {dagbag.py:587} INFO - Filling up the DagBag from /opt/airflow/dags/lab2_etl_ingest_data.py
+[2025-11-24T20:10:59.430+0000] {processor.py:925} INFO - DAG(s) 'lab2_etl_stock_ingest_yf' retrieved from /opt/airflow/dags/lab2_etl_ingest_data.py
+[2025-11-24T20:10:59.436+0000] {logging_mixin.py:190} INFO - [2025-11-24T20:10:59.436+0000] {dag.py:3229} INFO - Sync 1 DAGs
+[2025-11-24T20:10:59.443+0000] {logging_mixin.py:190} INFO - [2025-11-24T20:10:59.443+0000] {dag.py:4156} INFO - Setting next_dagrun for lab2_etl_stock_ingest_yf to 2025-11-24 02:15:00+00:00, run_after=2025-11-25 02:15:00+00:00
+[2025-11-24T20:10:59.448+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/lab2_etl_ingest_data.py took 0.254 seconds

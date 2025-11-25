@@ -1,0 +1,13 @@
+stock_analytics:
+  target: dev
+  outputs:
+    dev:
+      type: snowflake
+      account: SFEDU02-LVB17920
+      user: JAGUAR
+      password: "Asha@123##0000"
+      role: TRAINING_ROLE
+      database: assignment3_kh
+      warehouse: khushi_query_wh
+      schema: raw
+      threads: 1

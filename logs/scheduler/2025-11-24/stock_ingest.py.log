@@ -1,0 +1,259 @@
+[2025-11-24T19:52:49.449+0000] {processor.py:186} INFO - Started process (PID=479) to work on /opt/airflow/dags/stock_ingest.py
+[2025-11-24T19:52:49.451+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/stock_ingest.py for tasks to queue
+[2025-11-24T19:52:49.452+0000] {logging_mixin.py:190} INFO - [2025-11-24T19:52:49.452+0000] {dagbag.py:587} INFO - Filling up the DagBag from /opt/airflow/dags/stock_ingest.py
+[2025-11-24T19:52:49.932+0000] {processor.py:925} INFO - DAG(s) 'stock_ingest_yf' retrieved from /opt/airflow/dags/stock_ingest.py
+[2025-11-24T19:52:49.966+0000] {logging_mixin.py:190} INFO - [2025-11-24T19:52:49.966+0000] {dag.py:3229} INFO - Sync 1 DAGs
+[2025-11-24T19:52:49.972+0000] {logging_mixin.py:190} INFO - [2025-11-24T19:52:49.972+0000] {dag.py:4156} INFO - Setting next_dagrun for stock_ingest_yf to 2025-11-24 02:15:00+00:00, run_after=2025-11-25 02:15:00+00:00
+[2025-11-24T19:52:49.979+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/stock_ingest.py took 0.532 seconds
+[2025-11-24T19:53:20.455+0000] {processor.py:186} INFO - Started process (PID=516) to work on /opt/airflow/dags/stock_ingest.py
+[2025-11-24T19:53:20.456+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/stock_ingest.py for tasks to queue
+[2025-11-24T19:53:20.457+0000] {logging_mixin.py:190} INFO - [2025-11-24T19:53:20.457+0000] {dagbag.py:587} INFO - Filling up the DagBag from /opt/airflow/dags/stock_ingest.py
+[2025-11-24T19:53:20.751+0000] {processor.py:925} INFO - DAG(s) 'stock_ingest_yf' retrieved from /opt/airflow/dags/stock_ingest.py
+[2025-11-24T19:53:20.759+0000] {logging_mixin.py:190} INFO - [2025-11-24T19:53:20.758+0000] {dag.py:3229} INFO - Sync 1 DAGs
+[2025-11-24T19:53:20.766+0000] {logging_mixin.py:190} INFO - [2025-11-24T19:53:20.766+0000] {dag.py:4156} INFO - Setting next_dagrun for stock_ingest_yf to 2025-11-24 02:15:00+00:00, run_after=2025-11-25 02:15:00+00:00
+[2025-11-24T19:53:20.771+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/stock_ingest.py took 0.322 seconds
+[2025-11-24T19:53:51.240+0000] {processor.py:186} INFO - Started process (PID=547) to work on /opt/airflow/dags/stock_ingest.py
+[2025-11-24T19:53:51.240+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/stock_ingest.py for tasks to queue
+[2025-11-24T19:53:51.242+0000] {logging_mixin.py:190} INFO - [2025-11-24T19:53:51.242+0000] {dagbag.py:587} INFO - Filling up the DagBag from /opt/airflow/dags/stock_ingest.py
+[2025-11-24T19:53:51.538+0000] {processor.py:925} INFO - DAG(s) 'stock_ingest_yf' retrieved from /opt/airflow/dags/stock_ingest.py
+[2025-11-24T19:53:51.549+0000] {logging_mixin.py:190} INFO - [2025-11-24T19:53:51.548+0000] {dag.py:3229} INFO - Sync 1 DAGs
+[2025-11-24T19:53:51.559+0000] {logging_mixin.py:190} INFO - [2025-11-24T19:53:51.559+0000] {dag.py:4156} INFO - Setting next_dagrun for stock_ingest_yf to 2025-11-24 02:15:00+00:00, run_after=2025-11-25 02:15:00+00:00
+[2025-11-24T19:53:51.564+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/stock_ingest.py took 0.327 seconds
+[2025-11-24T19:54:22.030+0000] {processor.py:186} INFO - Started process (PID=576) to work on /opt/airflow/dags/stock_ingest.py
+[2025-11-24T19:54:22.031+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/stock_ingest.py for tasks to queue
+[2025-11-24T19:54:22.033+0000] {logging_mixin.py:190} INFO - [2025-11-24T19:54:22.033+0000] {dagbag.py:587} INFO - Filling up the DagBag from /opt/airflow/dags/stock_ingest.py
+[2025-11-24T19:54:22.351+0000] {processor.py:925} INFO - DAG(s) 'stock_ingest_yf' retrieved from /opt/airflow/dags/stock_ingest.py
+[2025-11-24T19:54:22.360+0000] {logging_mixin.py:190} INFO - [2025-11-24T19:54:22.360+0000] {dag.py:3229} INFO - Sync 1 DAGs
+[2025-11-24T19:54:22.372+0000] {logging_mixin.py:190} INFO - [2025-11-24T19:54:22.372+0000] {dag.py:4156} INFO - Setting next_dagrun for stock_ingest_yf to 2025-11-24 02:15:00+00:00, run_after=2025-11-25 02:15:00+00:00
+[2025-11-24T19:54:22.378+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/stock_ingest.py took 0.351 seconds
+[2025-11-24T19:54:52.556+0000] {processor.py:186} INFO - Started process (PID=609) to work on /opt/airflow/dags/stock_ingest.py
+[2025-11-24T19:54:52.556+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/stock_ingest.py for tasks to queue
+[2025-11-24T19:54:52.557+0000] {logging_mixin.py:190} INFO - [2025-11-24T19:54:52.557+0000] {dagbag.py:587} INFO - Filling up the DagBag from /opt/airflow/dags/stock_ingest.py
+[2025-11-24T19:54:52.875+0000] {processor.py:925} INFO - DAG(s) 'stock_ingest_yf' retrieved from /opt/airflow/dags/stock_ingest.py
+[2025-11-24T19:54:52.883+0000] {logging_mixin.py:190} INFO - [2025-11-24T19:54:52.882+0000] {dag.py:3229} INFO - Sync 1 DAGs
+[2025-11-24T19:54:52.892+0000] {logging_mixin.py:190} INFO - [2025-11-24T19:54:52.892+0000] {dag.py:4156} INFO - Setting next_dagrun for stock_ingest_yf to 2025-11-24 02:15:00+00:00, run_after=2025-11-25 02:15:00+00:00
+[2025-11-24T19:54:52.898+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/stock_ingest.py took 0.347 seconds
+[2025-11-24T19:55:23.323+0000] {processor.py:186} INFO - Started process (PID=638) to work on /opt/airflow/dags/stock_ingest.py
+[2025-11-24T19:55:23.324+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/stock_ingest.py for tasks to queue
+[2025-11-24T19:55:23.325+0000] {logging_mixin.py:190} INFO - [2025-11-24T19:55:23.324+0000] {dagbag.py:587} INFO - Filling up the DagBag from /opt/airflow/dags/stock_ingest.py
+[2025-11-24T19:55:23.519+0000] {processor.py:925} INFO - DAG(s) 'stock_ingest_yf' retrieved from /opt/airflow/dags/stock_ingest.py
+[2025-11-24T19:55:23.526+0000] {logging_mixin.py:190} INFO - [2025-11-24T19:55:23.526+0000] {dag.py:3229} INFO - Sync 1 DAGs
+[2025-11-24T19:55:23.532+0000] {logging_mixin.py:190} INFO - [2025-11-24T19:55:23.532+0000] {dag.py:4156} INFO - Setting next_dagrun for stock_ingest_yf to 2025-11-24 02:15:00+00:00, run_after=2025-11-25 02:15:00+00:00
+[2025-11-24T19:55:23.537+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/stock_ingest.py took 0.216 seconds
+[2025-11-24T19:55:53.761+0000] {processor.py:186} INFO - Started process (PID=669) to work on /opt/airflow/dags/stock_ingest.py
+[2025-11-24T19:55:53.762+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/stock_ingest.py for tasks to queue
+[2025-11-24T19:55:53.764+0000] {logging_mixin.py:190} INFO - [2025-11-24T19:55:53.764+0000] {dagbag.py:587} INFO - Filling up the DagBag from /opt/airflow/dags/stock_ingest.py
+[2025-11-24T19:55:54.047+0000] {processor.py:925} INFO - DAG(s) 'stock_ingest_yf' retrieved from /opt/airflow/dags/stock_ingest.py
+[2025-11-24T19:55:54.054+0000] {logging_mixin.py:190} INFO - [2025-11-24T19:55:54.053+0000] {dag.py:3229} INFO - Sync 1 DAGs
+[2025-11-24T19:55:54.060+0000] {logging_mixin.py:190} INFO - [2025-11-24T19:55:54.060+0000] {dag.py:4156} INFO - Setting next_dagrun for stock_ingest_yf to 2025-11-24 02:15:00+00:00, run_after=2025-11-25 02:15:00+00:00
+[2025-11-24T19:55:54.065+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/stock_ingest.py took 0.306 seconds
+[2025-11-24T19:56:24.220+0000] {processor.py:186} INFO - Started process (PID=702) to work on /opt/airflow/dags/stock_ingest.py
+[2025-11-24T19:56:24.222+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/stock_ingest.py for tasks to queue
+[2025-11-24T19:56:24.223+0000] {logging_mixin.py:190} INFO - [2025-11-24T19:56:24.223+0000] {dagbag.py:587} INFO - Filling up the DagBag from /opt/airflow/dags/stock_ingest.py
+[2025-11-24T19:56:24.422+0000] {processor.py:925} INFO - DAG(s) 'stock_ingest_yf' retrieved from /opt/airflow/dags/stock_ingest.py
+[2025-11-24T19:56:24.428+0000] {logging_mixin.py:190} INFO - [2025-11-24T19:56:24.428+0000] {dag.py:3229} INFO - Sync 1 DAGs
+[2025-11-24T19:56:24.434+0000] {logging_mixin.py:190} INFO - [2025-11-24T19:56:24.434+0000] {dag.py:4156} INFO - Setting next_dagrun for stock_ingest_yf to 2025-11-24 02:15:00+00:00, run_after=2025-11-25 02:15:00+00:00
+[2025-11-24T19:56:24.439+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/stock_ingest.py took 0.220 seconds
+[2025-11-24T19:56:54.682+0000] {processor.py:186} INFO - Started process (PID=731) to work on /opt/airflow/dags/stock_ingest.py
+[2025-11-24T19:56:54.686+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/stock_ingest.py for tasks to queue
+[2025-11-24T19:56:54.687+0000] {logging_mixin.py:190} INFO - [2025-11-24T19:56:54.687+0000] {dagbag.py:587} INFO - Filling up the DagBag from /opt/airflow/dags/stock_ingest.py
+[2025-11-24T19:56:54.976+0000] {processor.py:925} INFO - DAG(s) 'stock_ingest_yf' retrieved from /opt/airflow/dags/stock_ingest.py
+[2025-11-24T19:56:54.985+0000] {logging_mixin.py:190} INFO - [2025-11-24T19:56:54.984+0000] {dag.py:3229} INFO - Sync 1 DAGs
+[2025-11-24T19:56:54.992+0000] {logging_mixin.py:190} INFO - [2025-11-24T19:56:54.992+0000] {dag.py:4156} INFO - Setting next_dagrun for stock_ingest_yf to 2025-11-24 02:15:00+00:00, run_after=2025-11-25 02:15:00+00:00
+[2025-11-24T19:56:55.000+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/stock_ingest.py took 0.323 seconds
+[2025-11-24T19:57:25.190+0000] {processor.py:186} INFO - Started process (PID=762) to work on /opt/airflow/dags/stock_ingest.py
+[2025-11-24T19:57:25.191+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/stock_ingest.py for tasks to queue
+[2025-11-24T19:57:25.192+0000] {logging_mixin.py:190} INFO - [2025-11-24T19:57:25.192+0000] {dagbag.py:587} INFO - Filling up the DagBag from /opt/airflow/dags/stock_ingest.py
+[2025-11-24T19:57:25.438+0000] {processor.py:925} INFO - DAG(s) 'stock_ingest_yf' retrieved from /opt/airflow/dags/stock_ingest.py
+[2025-11-24T19:57:25.445+0000] {logging_mixin.py:190} INFO - [2025-11-24T19:57:25.444+0000] {dag.py:3229} INFO - Sync 1 DAGs
+[2025-11-24T19:57:25.452+0000] {logging_mixin.py:190} INFO - [2025-11-24T19:57:25.452+0000] {dag.py:4156} INFO - Setting next_dagrun for stock_ingest_yf to 2025-11-24 02:15:00+00:00, run_after=2025-11-25 02:15:00+00:00
+[2025-11-24T19:57:25.457+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/stock_ingest.py took 0.269 seconds
+[2025-11-24T19:57:55.715+0000] {processor.py:186} INFO - Started process (PID=795) to work on /opt/airflow/dags/stock_ingest.py
+[2025-11-24T19:57:55.716+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/stock_ingest.py for tasks to queue
+[2025-11-24T19:57:55.716+0000] {logging_mixin.py:190} INFO - [2025-11-24T19:57:55.716+0000] {dagbag.py:587} INFO - Filling up the DagBag from /opt/airflow/dags/stock_ingest.py
+[2025-11-24T19:57:56.005+0000] {processor.py:925} INFO - DAG(s) 'stock_ingest_yf' retrieved from /opt/airflow/dags/stock_ingest.py
+[2025-11-24T19:57:56.015+0000] {logging_mixin.py:190} INFO - [2025-11-24T19:57:56.015+0000] {dag.py:3229} INFO - Sync 1 DAGs
+[2025-11-24T19:57:56.023+0000] {logging_mixin.py:190} INFO - [2025-11-24T19:57:56.023+0000] {dag.py:4156} INFO - Setting next_dagrun for stock_ingest_yf to 2025-11-24 02:15:00+00:00, run_after=2025-11-25 02:15:00+00:00
+[2025-11-24T19:57:56.030+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/stock_ingest.py took 0.318 seconds
+[2025-11-24T19:58:26.474+0000] {processor.py:186} INFO - Started process (PID=824) to work on /opt/airflow/dags/stock_ingest.py
+[2025-11-24T19:58:26.478+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/stock_ingest.py for tasks to queue
+[2025-11-24T19:58:26.479+0000] {logging_mixin.py:190} INFO - [2025-11-24T19:58:26.479+0000] {dagbag.py:587} INFO - Filling up the DagBag from /opt/airflow/dags/stock_ingest.py
+[2025-11-24T19:58:26.749+0000] {processor.py:925} INFO - DAG(s) 'stock_ingest_yf' retrieved from /opt/airflow/dags/stock_ingest.py
+[2025-11-24T19:58:26.756+0000] {logging_mixin.py:190} INFO - [2025-11-24T19:58:26.755+0000] {dag.py:3229} INFO - Sync 1 DAGs
+[2025-11-24T19:58:26.762+0000] {logging_mixin.py:190} INFO - [2025-11-24T19:58:26.762+0000] {dag.py:4156} INFO - Setting next_dagrun for stock_ingest_yf to 2025-11-24 02:15:00+00:00, run_after=2025-11-25 02:15:00+00:00
+[2025-11-24T19:58:26.768+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/stock_ingest.py took 0.296 seconds
+[2025-11-24T19:58:56.962+0000] {processor.py:186} INFO - Started process (PID=855) to work on /opt/airflow/dags/stock_ingest.py
+[2025-11-24T19:58:56.962+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/stock_ingest.py for tasks to queue
+[2025-11-24T19:58:56.963+0000] {logging_mixin.py:190} INFO - [2025-11-24T19:58:56.963+0000] {dagbag.py:587} INFO - Filling up the DagBag from /opt/airflow/dags/stock_ingest.py
+[2025-11-24T19:58:57.202+0000] {processor.py:925} INFO - DAG(s) 'stock_ingest_yf' retrieved from /opt/airflow/dags/stock_ingest.py
+[2025-11-24T19:58:57.210+0000] {logging_mixin.py:190} INFO - [2025-11-24T19:58:57.209+0000] {dag.py:3229} INFO - Sync 1 DAGs
+[2025-11-24T19:58:57.216+0000] {logging_mixin.py:190} INFO - [2025-11-24T19:58:57.216+0000] {dag.py:4156} INFO - Setting next_dagrun for stock_ingest_yf to 2025-11-24 02:15:00+00:00, run_after=2025-11-25 02:15:00+00:00
+[2025-11-24T19:58:57.221+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/stock_ingest.py took 0.263 seconds
+[2025-11-24T19:59:27.406+0000] {processor.py:186} INFO - Started process (PID=888) to work on /opt/airflow/dags/stock_ingest.py
+[2025-11-24T19:59:27.406+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/stock_ingest.py for tasks to queue
+[2025-11-24T19:59:27.407+0000] {logging_mixin.py:190} INFO - [2025-11-24T19:59:27.407+0000] {dagbag.py:587} INFO - Filling up the DagBag from /opt/airflow/dags/stock_ingest.py
+[2025-11-24T19:59:27.609+0000] {processor.py:925} INFO - DAG(s) 'stock_ingest_yf' retrieved from /opt/airflow/dags/stock_ingest.py
+[2025-11-24T19:59:27.615+0000] {logging_mixin.py:190} INFO - [2025-11-24T19:59:27.615+0000] {dag.py:3229} INFO - Sync 1 DAGs
+[2025-11-24T19:59:27.622+0000] {logging_mixin.py:190} INFO - [2025-11-24T19:59:27.622+0000] {dag.py:4156} INFO - Setting next_dagrun for stock_ingest_yf to 2025-11-24 02:15:00+00:00, run_after=2025-11-25 02:15:00+00:00
+[2025-11-24T19:59:27.627+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/stock_ingest.py took 0.223 seconds
+[2025-11-24T19:59:58.075+0000] {processor.py:186} INFO - Started process (PID=919) to work on /opt/airflow/dags/stock_ingest.py
+[2025-11-24T19:59:58.076+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/stock_ingest.py for tasks to queue
+[2025-11-24T19:59:58.077+0000] {logging_mixin.py:190} INFO - [2025-11-24T19:59:58.077+0000] {dagbag.py:587} INFO - Filling up the DagBag from /opt/airflow/dags/stock_ingest.py
+[2025-11-24T19:59:58.316+0000] {processor.py:925} INFO - DAG(s) 'stock_ingest_yf' retrieved from /opt/airflow/dags/stock_ingest.py
+[2025-11-24T19:59:58.323+0000] {logging_mixin.py:190} INFO - [2025-11-24T19:59:58.323+0000] {dag.py:3229} INFO - Sync 1 DAGs
+[2025-11-24T19:59:58.331+0000] {logging_mixin.py:190} INFO - [2025-11-24T19:59:58.331+0000] {dag.py:4156} INFO - Setting next_dagrun for stock_ingest_yf to 2025-11-24 02:15:00+00:00, run_after=2025-11-25 02:15:00+00:00
+[2025-11-24T19:59:58.336+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/stock_ingest.py took 0.264 seconds
+[2025-11-24T20:00:28.732+0000] {processor.py:186} INFO - Started process (PID=950) to work on /opt/airflow/dags/stock_ingest.py
+[2025-11-24T20:00:28.733+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/stock_ingest.py for tasks to queue
+[2025-11-24T20:00:28.734+0000] {logging_mixin.py:190} INFO - [2025-11-24T20:00:28.734+0000] {dagbag.py:587} INFO - Filling up the DagBag from /opt/airflow/dags/stock_ingest.py
+[2025-11-24T20:00:28.922+0000] {processor.py:925} INFO - DAG(s) 'stock_ingest_yf' retrieved from /opt/airflow/dags/stock_ingest.py
+[2025-11-24T20:00:28.928+0000] {logging_mixin.py:190} INFO - [2025-11-24T20:00:28.928+0000] {dag.py:3229} INFO - Sync 1 DAGs
+[2025-11-24T20:00:28.934+0000] {logging_mixin.py:190} INFO - [2025-11-24T20:00:28.934+0000] {dag.py:4156} INFO - Setting next_dagrun for stock_ingest_yf to 2025-11-24 02:15:00+00:00, run_after=2025-11-25 02:15:00+00:00
+[2025-11-24T20:00:28.939+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/stock_ingest.py took 0.209 seconds
+[2025-11-24T20:00:59.348+0000] {processor.py:186} INFO - Started process (PID=981) to work on /opt/airflow/dags/stock_ingest.py
+[2025-11-24T20:00:59.348+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/stock_ingest.py for tasks to queue
+[2025-11-24T20:00:59.349+0000] {logging_mixin.py:190} INFO - [2025-11-24T20:00:59.349+0000] {dagbag.py:587} INFO - Filling up the DagBag from /opt/airflow/dags/stock_ingest.py
+[2025-11-24T20:00:59.593+0000] {processor.py:925} INFO - DAG(s) 'stock_ingest_yf' retrieved from /opt/airflow/dags/stock_ingest.py
+[2025-11-24T20:00:59.611+0000] {logging_mixin.py:190} INFO - [2025-11-24T20:00:59.611+0000] {dag.py:3229} INFO - Sync 1 DAGs
+[2025-11-24T20:00:59.638+0000] {logging_mixin.py:190} INFO - [2025-11-24T20:00:59.638+0000] {dag.py:4156} INFO - Setting next_dagrun for stock_ingest_yf to 2025-11-24 02:15:00+00:00, run_after=2025-11-25 02:15:00+00:00
+[2025-11-24T20:00:59.649+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/stock_ingest.py took 0.304 seconds
+[2025-11-24T20:01:30.054+0000] {processor.py:186} INFO - Started process (PID=1010) to work on /opt/airflow/dags/stock_ingest.py
+[2025-11-24T20:01:30.056+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/stock_ingest.py for tasks to queue
+[2025-11-24T20:01:30.057+0000] {logging_mixin.py:190} INFO - [2025-11-24T20:01:30.057+0000] {dagbag.py:587} INFO - Filling up the DagBag from /opt/airflow/dags/stock_ingest.py
+[2025-11-24T20:01:30.280+0000] {processor.py:925} INFO - DAG(s) 'stock_ingest_yf' retrieved from /opt/airflow/dags/stock_ingest.py
+[2025-11-24T20:01:30.287+0000] {logging_mixin.py:190} INFO - [2025-11-24T20:01:30.287+0000] {dag.py:3229} INFO - Sync 1 DAGs
+[2025-11-24T20:01:30.293+0000] {logging_mixin.py:190} INFO - [2025-11-24T20:01:30.293+0000] {dag.py:4156} INFO - Setting next_dagrun for stock_ingest_yf to 2025-11-24 02:15:00+00:00, run_after=2025-11-25 02:15:00+00:00
+[2025-11-24T20:01:30.298+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/stock_ingest.py took 0.247 seconds
+[2025-11-24T20:02:00.567+0000] {processor.py:186} INFO - Started process (PID=1041) to work on /opt/airflow/dags/stock_ingest.py
+[2025-11-24T20:02:00.568+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/stock_ingest.py for tasks to queue
+[2025-11-24T20:02:00.569+0000] {logging_mixin.py:190} INFO - [2025-11-24T20:02:00.569+0000] {dagbag.py:587} INFO - Filling up the DagBag from /opt/airflow/dags/stock_ingest.py
+[2025-11-24T20:02:00.820+0000] {processor.py:925} INFO - DAG(s) 'stock_ingest_yf' retrieved from /opt/airflow/dags/stock_ingest.py
+[2025-11-24T20:02:00.827+0000] {logging_mixin.py:190} INFO - [2025-11-24T20:02:00.826+0000] {dag.py:3229} INFO - Sync 1 DAGs
+[2025-11-24T20:02:00.834+0000] {logging_mixin.py:190} INFO - [2025-11-24T20:02:00.834+0000] {dag.py:4156} INFO - Setting next_dagrun for stock_ingest_yf to 2025-11-24 02:15:00+00:00, run_after=2025-11-25 02:15:00+00:00
+[2025-11-24T20:02:00.840+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/stock_ingest.py took 0.276 seconds
+[2025-11-24T20:02:30.993+0000] {processor.py:186} INFO - Started process (PID=1074) to work on /opt/airflow/dags/stock_ingest.py
+[2025-11-24T20:02:30.993+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/stock_ingest.py for tasks to queue
+[2025-11-24T20:02:30.994+0000] {logging_mixin.py:190} INFO - [2025-11-24T20:02:30.994+0000] {dagbag.py:587} INFO - Filling up the DagBag from /opt/airflow/dags/stock_ingest.py
+[2025-11-24T20:02:31.198+0000] {processor.py:925} INFO - DAG(s) 'stock_ingest_yf' retrieved from /opt/airflow/dags/stock_ingest.py
+[2025-11-24T20:02:31.205+0000] {logging_mixin.py:190} INFO - [2025-11-24T20:02:31.205+0000] {dag.py:3229} INFO - Sync 1 DAGs
+[2025-11-24T20:02:31.211+0000] {logging_mixin.py:190} INFO - [2025-11-24T20:02:31.211+0000] {dag.py:4156} INFO - Setting next_dagrun for stock_ingest_yf to 2025-11-24 02:15:00+00:00, run_after=2025-11-25 02:15:00+00:00
+[2025-11-24T20:02:31.216+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/stock_ingest.py took 0.226 seconds
+[2025-11-24T20:03:01.431+0000] {processor.py:186} INFO - Started process (PID=1109) to work on /opt/airflow/dags/stock_ingest.py
+[2025-11-24T20:03:01.431+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/stock_ingest.py for tasks to queue
+[2025-11-24T20:03:01.433+0000] {logging_mixin.py:190} INFO - [2025-11-24T20:03:01.432+0000] {dagbag.py:587} INFO - Filling up the DagBag from /opt/airflow/dags/stock_ingest.py
+[2025-11-24T20:03:01.662+0000] {processor.py:925} INFO - DAG(s) 'stock_ingest_yf' retrieved from /opt/airflow/dags/stock_ingest.py
+[2025-11-24T20:03:01.669+0000] {logging_mixin.py:190} INFO - [2025-11-24T20:03:01.668+0000] {dag.py:3229} INFO - Sync 1 DAGs
+[2025-11-24T20:03:01.675+0000] {logging_mixin.py:190} INFO - [2025-11-24T20:03:01.675+0000] {dag.py:4156} INFO - Setting next_dagrun for stock_ingest_yf to 2025-11-24 02:15:00+00:00, run_after=2025-11-25 02:15:00+00:00
+[2025-11-24T20:03:01.681+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/stock_ingest.py took 0.252 seconds
+[2025-11-24T20:03:31.898+0000] {processor.py:186} INFO - Started process (PID=1146) to work on /opt/airflow/dags/stock_ingest.py
+[2025-11-24T20:03:31.899+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/stock_ingest.py for tasks to queue
+[2025-11-24T20:03:31.900+0000] {logging_mixin.py:190} INFO - [2025-11-24T20:03:31.900+0000] {dagbag.py:587} INFO - Filling up the DagBag from /opt/airflow/dags/stock_ingest.py
+[2025-11-24T20:03:32.093+0000] {processor.py:925} INFO - DAG(s) 'stock_ingest_yf' retrieved from /opt/airflow/dags/stock_ingest.py
+[2025-11-24T20:03:32.100+0000] {logging_mixin.py:190} INFO - [2025-11-24T20:03:32.100+0000] {dag.py:3229} INFO - Sync 1 DAGs
+[2025-11-24T20:03:32.106+0000] {logging_mixin.py:190} INFO - [2025-11-24T20:03:32.106+0000] {dag.py:4156} INFO - Setting next_dagrun for stock_ingest_yf to 2025-11-24 02:15:00+00:00, run_after=2025-11-25 02:15:00+00:00
+[2025-11-24T20:03:32.111+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/stock_ingest.py took 0.215 seconds
+[2025-11-24T20:04:02.530+0000] {processor.py:186} INFO - Started process (PID=1219) to work on /opt/airflow/dags/stock_ingest.py
+[2025-11-24T20:04:02.531+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/stock_ingest.py for tasks to queue
+[2025-11-24T20:04:02.532+0000] {logging_mixin.py:190} INFO - [2025-11-24T20:04:02.532+0000] {dagbag.py:587} INFO - Filling up the DagBag from /opt/airflow/dags/stock_ingest.py
+[2025-11-24T20:04:02.806+0000] {processor.py:925} INFO - DAG(s) 'stock_ingest_yf' retrieved from /opt/airflow/dags/stock_ingest.py
+[2025-11-24T20:04:02.814+0000] {logging_mixin.py:190} INFO - [2025-11-24T20:04:02.814+0000] {dag.py:3229} INFO - Sync 1 DAGs
+[2025-11-24T20:04:02.822+0000] {logging_mixin.py:190} INFO - [2025-11-24T20:04:02.822+0000] {dag.py:4156} INFO - Setting next_dagrun for stock_ingest_yf to 2025-11-24 02:15:00+00:00, run_after=2025-11-25 02:15:00+00:00
+[2025-11-24T20:04:02.827+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/stock_ingest.py took 0.300 seconds
+[2025-11-24T20:04:33.245+0000] {processor.py:186} INFO - Started process (PID=1281) to work on /opt/airflow/dags/stock_ingest.py
+[2025-11-24T20:04:33.245+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/stock_ingest.py for tasks to queue
+[2025-11-24T20:04:33.246+0000] {logging_mixin.py:190} INFO - [2025-11-24T20:04:33.246+0000] {dagbag.py:587} INFO - Filling up the DagBag from /opt/airflow/dags/stock_ingest.py
+[2025-11-24T20:04:33.462+0000] {processor.py:925} INFO - DAG(s) 'stock_ingest_yf' retrieved from /opt/airflow/dags/stock_ingest.py
+[2025-11-24T20:04:33.470+0000] {logging_mixin.py:190} INFO - [2025-11-24T20:04:33.469+0000] {dag.py:3229} INFO - Sync 1 DAGs
+[2025-11-24T20:04:33.481+0000] {logging_mixin.py:190} INFO - [2025-11-24T20:04:33.481+0000] {dag.py:4156} INFO - Setting next_dagrun for stock_ingest_yf to 2025-11-24 02:15:00+00:00, run_after=2025-11-25 02:15:00+00:00
+[2025-11-24T20:04:33.487+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/stock_ingest.py took 0.245 seconds
+[2025-11-24T20:05:03.731+0000] {processor.py:186} INFO - Started process (PID=1327) to work on /opt/airflow/dags/stock_ingest.py
+[2025-11-24T20:05:03.732+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/stock_ingest.py for tasks to queue
+[2025-11-24T20:05:03.735+0000] {logging_mixin.py:190} INFO - [2025-11-24T20:05:03.735+0000] {dagbag.py:587} INFO - Filling up the DagBag from /opt/airflow/dags/stock_ingest.py
+[2025-11-24T20:05:03.960+0000] {processor.py:925} INFO - DAG(s) 'stock_ingest_yf' retrieved from /opt/airflow/dags/stock_ingest.py
+[2025-11-24T20:05:03.967+0000] {logging_mixin.py:190} INFO - [2025-11-24T20:05:03.967+0000] {dag.py:3229} INFO - Sync 1 DAGs
+[2025-11-24T20:05:03.973+0000] {logging_mixin.py:190} INFO - [2025-11-24T20:05:03.973+0000] {dag.py:4156} INFO - Setting next_dagrun for stock_ingest_yf to 2025-11-24 02:15:00+00:00, run_after=2025-11-25 02:15:00+00:00
+[2025-11-24T20:05:03.978+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/stock_ingest.py took 0.250 seconds
+[2025-11-24T20:05:34.231+0000] {processor.py:186} INFO - Started process (PID=1363) to work on /opt/airflow/dags/stock_ingest.py
+[2025-11-24T20:05:34.231+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/stock_ingest.py for tasks to queue
+[2025-11-24T20:05:34.235+0000] {logging_mixin.py:190} INFO - [2025-11-24T20:05:34.234+0000] {dagbag.py:587} INFO - Filling up the DagBag from /opt/airflow/dags/stock_ingest.py
+[2025-11-24T20:05:34.474+0000] {processor.py:925} INFO - DAG(s) 'stock_ingest_yf' retrieved from /opt/airflow/dags/stock_ingest.py
+[2025-11-24T20:05:34.481+0000] {logging_mixin.py:190} INFO - [2025-11-24T20:05:34.481+0000] {dag.py:3229} INFO - Sync 1 DAGs
+[2025-11-24T20:05:34.487+0000] {logging_mixin.py:190} INFO - [2025-11-24T20:05:34.487+0000] {dag.py:4156} INFO - Setting next_dagrun for stock_ingest_yf to 2025-11-24 02:15:00+00:00, run_after=2025-11-25 02:15:00+00:00
+[2025-11-24T20:05:34.492+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/stock_ingest.py took 0.264 seconds
+[2025-11-24T20:06:04.734+0000] {processor.py:186} INFO - Started process (PID=1401) to work on /opt/airflow/dags/stock_ingest.py
+[2025-11-24T20:06:04.735+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/stock_ingest.py for tasks to queue
+[2025-11-24T20:06:04.736+0000] {logging_mixin.py:190} INFO - [2025-11-24T20:06:04.736+0000] {dagbag.py:587} INFO - Filling up the DagBag from /opt/airflow/dags/stock_ingest.py
+[2025-11-24T20:06:04.951+0000] {processor.py:925} INFO - DAG(s) 'stock_ingest_yf' retrieved from /opt/airflow/dags/stock_ingest.py
+[2025-11-24T20:06:04.957+0000] {logging_mixin.py:190} INFO - [2025-11-24T20:06:04.957+0000] {dag.py:3229} INFO - Sync 1 DAGs
+[2025-11-24T20:06:04.964+0000] {logging_mixin.py:190} INFO - [2025-11-24T20:06:04.964+0000] {dag.py:4156} INFO - Setting next_dagrun for stock_ingest_yf to 2025-11-24 02:15:00+00:00, run_after=2025-11-25 02:15:00+00:00
+[2025-11-24T20:06:04.969+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/stock_ingest.py took 0.237 seconds
+[2025-11-24T20:06:35.515+0000] {processor.py:186} INFO - Started process (PID=1437) to work on /opt/airflow/dags/stock_ingest.py
+[2025-11-24T20:06:35.518+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/stock_ingest.py for tasks to queue
+[2025-11-24T20:06:35.519+0000] {logging_mixin.py:190} INFO - [2025-11-24T20:06:35.519+0000] {dagbag.py:587} INFO - Filling up the DagBag from /opt/airflow/dags/stock_ingest.py
+[2025-11-24T20:06:35.746+0000] {processor.py:925} INFO - DAG(s) 'stock_ingest_yf' retrieved from /opt/airflow/dags/stock_ingest.py
+[2025-11-24T20:06:35.753+0000] {logging_mixin.py:190} INFO - [2025-11-24T20:06:35.753+0000] {dag.py:3229} INFO - Sync 1 DAGs
+[2025-11-24T20:06:35.760+0000] {logging_mixin.py:190} INFO - [2025-11-24T20:06:35.759+0000] {dag.py:4156} INFO - Setting next_dagrun for stock_ingest_yf to 2025-11-24 02:15:00+00:00, run_after=2025-11-25 02:15:00+00:00
+[2025-11-24T20:06:35.765+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/stock_ingest.py took 0.254 seconds
+[2025-11-24T20:07:06.055+0000] {processor.py:186} INFO - Started process (PID=1471) to work on /opt/airflow/dags/stock_ingest.py
+[2025-11-24T20:07:06.056+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/stock_ingest.py for tasks to queue
+[2025-11-24T20:07:06.058+0000] {logging_mixin.py:190} INFO - [2025-11-24T20:07:06.058+0000] {dagbag.py:587} INFO - Filling up the DagBag from /opt/airflow/dags/stock_ingest.py
+[2025-11-24T20:07:06.299+0000] {processor.py:925} INFO - DAG(s) 'stock_ingest_yf' retrieved from /opt/airflow/dags/stock_ingest.py
+[2025-11-24T20:07:06.307+0000] {logging_mixin.py:190} INFO - [2025-11-24T20:07:06.306+0000] {dag.py:3229} INFO - Sync 1 DAGs
+[2025-11-24T20:07:06.314+0000] {logging_mixin.py:190} INFO - [2025-11-24T20:07:06.314+0000] {dag.py:4156} INFO - Setting next_dagrun for stock_ingest_yf to 2025-11-24 02:15:00+00:00, run_after=2025-11-25 02:15:00+00:00
+[2025-11-24T20:07:06.319+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/stock_ingest.py took 0.267 seconds
+[2025-11-24T20:07:36.560+0000] {processor.py:186} INFO - Started process (PID=1508) to work on /opt/airflow/dags/stock_ingest.py
+[2025-11-24T20:07:36.563+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/stock_ingest.py for tasks to queue
+[2025-11-24T20:07:36.564+0000] {logging_mixin.py:190} INFO - [2025-11-24T20:07:36.564+0000] {dagbag.py:587} INFO - Filling up the DagBag from /opt/airflow/dags/stock_ingest.py
+[2025-11-24T20:07:36.782+0000] {processor.py:925} INFO - DAG(s) 'stock_ingest_yf' retrieved from /opt/airflow/dags/stock_ingest.py
+[2025-11-24T20:07:36.789+0000] {logging_mixin.py:190} INFO - [2025-11-24T20:07:36.789+0000] {dag.py:3229} INFO - Sync 1 DAGs
+[2025-11-24T20:07:36.796+0000] {logging_mixin.py:190} INFO - [2025-11-24T20:07:36.795+0000] {dag.py:4156} INFO - Setting next_dagrun for stock_ingest_yf to 2025-11-24 02:15:00+00:00, run_after=2025-11-25 02:15:00+00:00
+[2025-11-24T20:07:36.800+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/stock_ingest.py took 0.242 seconds
+[2025-11-24T20:08:07.071+0000] {processor.py:186} INFO - Started process (PID=1543) to work on /opt/airflow/dags/stock_ingest.py
+[2025-11-24T20:08:07.072+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/stock_ingest.py for tasks to queue
+[2025-11-24T20:08:07.073+0000] {logging_mixin.py:190} INFO - [2025-11-24T20:08:07.073+0000] {dagbag.py:587} INFO - Filling up the DagBag from /opt/airflow/dags/stock_ingest.py
+[2025-11-24T20:08:07.276+0000] {processor.py:925} INFO - DAG(s) 'stock_ingest_yf' retrieved from /opt/airflow/dags/stock_ingest.py
+[2025-11-24T20:08:07.282+0000] {logging_mixin.py:190} INFO - [2025-11-24T20:08:07.282+0000] {dag.py:3229} INFO - Sync 1 DAGs
+[2025-11-24T20:08:07.289+0000] {logging_mixin.py:190} INFO - [2025-11-24T20:08:07.289+0000] {dag.py:4156} INFO - Setting next_dagrun for stock_ingest_yf to 2025-11-24 02:15:00+00:00, run_after=2025-11-25 02:15:00+00:00
+[2025-11-24T20:08:07.293+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/stock_ingest.py took 0.225 seconds
+[2025-11-24T20:08:37.567+0000] {processor.py:186} INFO - Started process (PID=1581) to work on /opt/airflow/dags/stock_ingest.py
+[2025-11-24T20:08:37.567+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/stock_ingest.py for tasks to queue
+[2025-11-24T20:08:37.568+0000] {logging_mixin.py:190} INFO - [2025-11-24T20:08:37.568+0000] {dagbag.py:587} INFO - Filling up the DagBag from /opt/airflow/dags/stock_ingest.py
+[2025-11-24T20:08:37.760+0000] {processor.py:925} INFO - DAG(s) 'stock_ingest_yf' retrieved from /opt/airflow/dags/stock_ingest.py
+[2025-11-24T20:08:37.767+0000] {logging_mixin.py:190} INFO - [2025-11-24T20:08:37.766+0000] {dag.py:3229} INFO - Sync 1 DAGs
+[2025-11-24T20:08:37.773+0000] {logging_mixin.py:190} INFO - [2025-11-24T20:08:37.773+0000] {dag.py:4156} INFO - Setting next_dagrun for stock_ingest_yf to 2025-11-24 02:15:00+00:00, run_after=2025-11-25 02:15:00+00:00
+[2025-11-24T20:08:37.778+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/stock_ingest.py took 0.213 seconds
+[2025-11-24T20:09:08.202+0000] {processor.py:186} INFO - Started process (PID=1615) to work on /opt/airflow/dags/stock_ingest.py
+[2025-11-24T20:09:08.204+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/stock_ingest.py for tasks to queue
+[2025-11-24T20:09:08.205+0000] {logging_mixin.py:190} INFO - [2025-11-24T20:09:08.205+0000] {dagbag.py:587} INFO - Filling up the DagBag from /opt/airflow/dags/stock_ingest.py
+[2025-11-24T20:09:08.400+0000] {processor.py:925} INFO - DAG(s) 'stock_ingest_yf' retrieved from /opt/airflow/dags/stock_ingest.py
+[2025-11-24T20:09:08.406+0000] {logging_mixin.py:190} INFO - [2025-11-24T20:09:08.406+0000] {dag.py:3229} INFO - Sync 1 DAGs
+[2025-11-24T20:09:08.412+0000] {logging_mixin.py:190} INFO - [2025-11-24T20:09:08.412+0000] {dag.py:4156} INFO - Setting next_dagrun for stock_ingest_yf to 2025-11-24 02:15:00+00:00, run_after=2025-11-25 02:15:00+00:00
+[2025-11-24T20:09:08.417+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/stock_ingest.py took 0.217 seconds
+[2025-11-24T20:09:38.716+0000] {processor.py:186} INFO - Started process (PID=1653) to work on /opt/airflow/dags/stock_ingest.py
+[2025-11-24T20:09:38.717+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/stock_ingest.py for tasks to queue
+[2025-11-24T20:09:38.718+0000] {logging_mixin.py:190} INFO - [2025-11-24T20:09:38.718+0000] {dagbag.py:587} INFO - Filling up the DagBag from /opt/airflow/dags/stock_ingest.py
+[2025-11-24T20:09:38.912+0000] {processor.py:925} INFO - DAG(s) 'stock_ingest_yf' retrieved from /opt/airflow/dags/stock_ingest.py
+[2025-11-24T20:09:38.918+0000] {logging_mixin.py:190} INFO - [2025-11-24T20:09:38.918+0000] {dag.py:3229} INFO - Sync 1 DAGs
+[2025-11-24T20:09:38.925+0000] {logging_mixin.py:190} INFO - [2025-11-24T20:09:38.925+0000] {dag.py:4156} INFO - Setting next_dagrun for stock_ingest_yf to 2025-11-24 02:15:00+00:00, run_after=2025-11-25 02:15:00+00:00
+[2025-11-24T20:09:38.930+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/stock_ingest.py took 0.216 seconds
+[2025-11-24T20:10:09.409+0000] {processor.py:186} INFO - Started process (PID=1687) to work on /opt/airflow/dags/stock_ingest.py
+[2025-11-24T20:10:09.409+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/stock_ingest.py for tasks to queue
+[2025-11-24T20:10:09.411+0000] {logging_mixin.py:190} INFO - [2025-11-24T20:10:09.411+0000] {dagbag.py:587} INFO - Filling up the DagBag from /opt/airflow/dags/stock_ingest.py
+[2025-11-24T20:10:09.607+0000] {processor.py:925} INFO - DAG(s) 'stock_ingest_yf' retrieved from /opt/airflow/dags/stock_ingest.py
+[2025-11-24T20:10:09.613+0000] {logging_mixin.py:190} INFO - [2025-11-24T20:10:09.612+0000] {dag.py:3229} INFO - Sync 1 DAGs
+[2025-11-24T20:10:09.619+0000] {logging_mixin.py:190} INFO - [2025-11-24T20:10:09.619+0000] {dag.py:4156} INFO - Setting next_dagrun for stock_ingest_yf to 2025-11-24 02:15:00+00:00, run_after=2025-11-25 02:15:00+00:00
+[2025-11-24T20:10:09.623+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/stock_ingest.py took 0.217 seconds
+[2025-11-24T20:10:39.908+0000] {processor.py:186} INFO - Started process (PID=1723) to work on /opt/airflow/dags/stock_ingest.py
+[2025-11-24T20:10:39.910+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/stock_ingest.py for tasks to queue
+[2025-11-24T20:10:39.912+0000] {logging_mixin.py:190} INFO - [2025-11-24T20:10:39.911+0000] {dagbag.py:587} INFO - Filling up the DagBag from /opt/airflow/dags/stock_ingest.py
+[2025-11-24T20:10:40.123+0000] {processor.py:925} INFO - DAG(s) 'stock_ingest_yf' retrieved from /opt/airflow/dags/stock_ingest.py
+[2025-11-24T20:10:40.129+0000] {logging_mixin.py:190} INFO - [2025-11-24T20:10:40.129+0000] {dag.py:3229} INFO - Sync 1 DAGs
+[2025-11-24T20:10:40.136+0000] {logging_mixin.py:190} INFO - [2025-11-24T20:10:40.136+0000] {dag.py:4156} INFO - Setting next_dagrun for stock_ingest_yf to 2025-11-24 02:15:00+00:00, run_after=2025-11-25 02:15:00+00:00
+[2025-11-24T20:10:40.140+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/stock_ingest.py took 0.235 seconds
+[2025-11-24T20:11:10.397+0000] {processor.py:186} INFO - Started process (PID=1761) to work on /opt/airflow/dags/stock_ingest.py
+[2025-11-24T20:11:10.400+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/stock_ingest.py for tasks to queue
+[2025-11-24T20:11:10.401+0000] {logging_mixin.py:190} INFO - [2025-11-24T20:11:10.401+0000] {dagbag.py:587} INFO - Filling up the DagBag from /opt/airflow/dags/stock_ingest.py
+[2025-11-24T20:11:10.592+0000] {processor.py:925} INFO - DAG(s) 'stock_ingest_yf' retrieved from /opt/airflow/dags/stock_ingest.py
+[2025-11-24T20:11:10.598+0000] {logging_mixin.py:190} INFO - [2025-11-24T20:11:10.598+0000] {dag.py:3229} INFO - Sync 1 DAGs
+[2025-11-24T20:11:10.605+0000] {logging_mixin.py:190} INFO - [2025-11-24T20:11:10.604+0000] {dag.py:4156} INFO - Setting next_dagrun for stock_ingest_yf to 2025-11-24 02:15:00+00:00, run_after=2025-11-25 02:15:00+00:00
+[2025-11-24T20:11:10.609+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/stock_ingest.py took 0.214 seconds

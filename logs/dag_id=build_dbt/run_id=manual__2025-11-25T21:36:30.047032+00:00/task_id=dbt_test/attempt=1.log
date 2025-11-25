@@ -1,0 +1,81 @@
+[2025-11-25T21:36:42.646+0000] {local_task_job_runner.py:120} INFO - ::group::Pre task execution logs
+[2025-11-25T21:36:42.655+0000] {taskinstance.py:2076} INFO - Dependencies all met for dep_context=non-requeueable deps ti=<TaskInstance: build_dbt.dbt_test manual__2025-11-25T21:36:30.047032+00:00 [queued]>
+[2025-11-25T21:36:42.658+0000] {taskinstance.py:2076} INFO - Dependencies all met for dep_context=requeueable deps ti=<TaskInstance: build_dbt.dbt_test manual__2025-11-25T21:36:30.047032+00:00 [queued]>
+[2025-11-25T21:36:42.658+0000] {taskinstance.py:2306} INFO - Starting attempt 1 of 2
+[2025-11-25T21:36:42.662+0000] {taskinstance.py:2330} INFO - Executing <Task(BashOperator): dbt_test> on 2025-11-25 21:36:30.047032+00:00
+[2025-11-25T21:36:42.665+0000] {warnings.py:112} WARNING - /home/***/.local/lib/python3.12/site-packages/***/task/task_runner/standard_task_runner.py:61: DeprecationWarning: This process (pid=662) is multi-threaded, use of fork() may lead to deadlocks in the child.
+  pid = os.fork()
+
+[2025-11-25T21:36:42.665+0000] {standard_task_runner.py:63} INFO - Started process 663 to run task
+[2025-11-25T21:36:42.665+0000] {standard_task_runner.py:90} INFO - Running: ['***', 'tasks', 'run', 'build_dbt', 'dbt_test', 'manual__2025-11-25T21:36:30.047032+00:00', '--job-id', '70', '--raw', '--subdir', 'DAGS_FOLDER/build_dbt.py', '--cfg-path', '/tmp/tmpdwhwlmfu']
+[2025-11-25T21:36:42.666+0000] {standard_task_runner.py:91} INFO - Job 70: Subtask dbt_test
+[2025-11-25T21:36:42.683+0000] {task_command.py:426} INFO - Running <TaskInstance: build_dbt.dbt_test manual__2025-11-25T21:36:30.047032+00:00 [running]> on host 47ccee2b3640
+[2025-11-25T21:36:42.708+0000] {taskinstance.py:2648} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='***' AIRFLOW_CTX_DAG_ID='build_dbt' AIRFLOW_CTX_TASK_ID='dbt_test' AIRFLOW_CTX_EXECUTION_DATE='2025-11-25T21:36:30.047032+00:00' AIRFLOW_CTX_TRY_NUMBER='1' AIRFLOW_CTX_DAG_RUN_ID='manual__2025-11-25T21:36:30.047032+00:00'
+[2025-11-25T21:36:42.709+0000] {taskinstance.py:430} INFO - ::endgroup::
+[2025-11-25T21:36:42.714+0000] {subprocess.py:63} INFO - Tmp dir root location: /tmp
+[2025-11-25T21:36:42.714+0000] {subprocess.py:75} INFO - Running command: ['/usr/bin/bash', '-c', 'cd /opt/***/dbt && dbt test --profiles-dir /opt/***/dbt']
+[2025-11-25T21:36:42.718+0000] {subprocess.py:86} INFO - Output:
+[2025-11-25T21:36:43.860+0000] {subprocess.py:93} INFO - [0m21:36:43  Running with dbt=1.7.18
+[2025-11-25T21:36:44.352+0000] {subprocess.py:93} INFO - [0m21:36:44  Registered adapter: snowflake=1.7.5
+[2025-11-25T21:36:44.386+0000] {subprocess.py:93} INFO - [0m21:36:44  [[33mWARNING[0m]: Configuration paths exist in your dbt_project.yml file which do not apply to any resources.
+[2025-11-25T21:36:44.387+0000] {subprocess.py:93} INFO - There are 2 unused configuration paths:
+[2025-11-25T21:36:44.387+0000] {subprocess.py:93} INFO - - models.build_dbt.output
+[2025-11-25T21:36:44.387+0000] {subprocess.py:93} INFO - - models.build_dbt.input
+[2025-11-25T21:36:44.397+0000] {subprocess.py:93} INFO - [0m21:36:44  Found 5 models, 2 snapshots, 11 tests, 2 sources, 0 exposures, 0 metrics, 431 macros, 0 groups, 0 semantic models
+[2025-11-25T21:36:44.398+0000] {subprocess.py:93} INFO - [0m21:36:44
+[2025-11-25T21:36:46.341+0000] {subprocess.py:93} INFO - [0m21:36:46  Concurrency: 1 threads (target='dev')
+[2025-11-25T21:36:46.343+0000] {subprocess.py:93} INFO - [0m21:36:46
+[2025-11-25T21:36:46.357+0000] {subprocess.py:93} INFO - [0m21:36:46  1 of 11 START test not_null_moving_averages_close_price ........................ [RUN]
+[2025-11-25T21:36:47.072+0000] {subprocess.py:93} INFO - [0m21:36:47  1 of 11 PASS not_null_moving_averages_close_price .............................. [[32mPASS[0m in 0.71s]
+[2025-11-25T21:36:47.078+0000] {subprocess.py:93} INFO - [0m21:36:47  2 of 11 START test not_null_moving_averages_date ............................... [RUN]
+[2025-11-25T21:36:47.958+0000] {subprocess.py:93} INFO - [0m21:36:47  2 of 11 PASS not_null_moving_averages_date ..................................... [[32mPASS[0m in 0.88s]
+[2025-11-25T21:36:47.962+0000] {subprocess.py:93} INFO - [0m21:36:47  3 of 11 START test not_null_moving_averages_sma_3d ............................. [RUN]
+[2025-11-25T21:36:48.634+0000] {subprocess.py:93} INFO - [0m21:36:48  3 of 11 PASS not_null_moving_averages_sma_3d ................................... [[32mPASS[0m in 0.67s]
+[2025-11-25T21:36:48.639+0000] {subprocess.py:93} INFO - [0m21:36:48  4 of 11 START test not_null_moving_averages_symbol ............................. [RUN]
+[2025-11-25T21:36:49.396+0000] {subprocess.py:93} INFO - [0m21:36:49  4 of 11 PASS not_null_moving_averages_symbol ................................... [[32mPASS[0m in 0.76s]
+[2025-11-25T21:36:49.401+0000] {subprocess.py:93} INFO - [0m21:36:49  5 of 11 START test not_null_rsi_calculations_close_price ....................... [RUN]
+[2025-11-25T21:36:50.212+0000] {subprocess.py:93} INFO - [0m21:36:50  5 of 11 PASS not_null_rsi_calculations_close_price ............................. [[32mPASS[0m in 0.81s]
+[2025-11-25T21:36:50.215+0000] {subprocess.py:93} INFO - [0m21:36:50  6 of 11 START test not_null_rsi_calculations_date .............................. [RUN]
+[2025-11-25T21:36:51.058+0000] {subprocess.py:93} INFO - [0m21:36:51  6 of 11 PASS not_null_rsi_calculations_date .................................... [[32mPASS[0m in 0.84s]
+[2025-11-25T21:36:51.061+0000] {subprocess.py:93} INFO - [0m21:36:51  7 of 11 START test not_null_rsi_calculations_rsi ............................... [RUN]
+[2025-11-25T21:36:51.689+0000] {subprocess.py:93} INFO - [0m21:36:51  7 of 11 FAIL 2 not_null_rsi_calculations_rsi ................................... [[31mFAIL 2[0m in 0.63s]
+[2025-11-25T21:36:51.693+0000] {subprocess.py:93} INFO - [0m21:36:51  8 of 11 START test not_null_rsi_calculations_symbol ............................ [RUN]
+[2025-11-25T21:36:52.591+0000] {subprocess.py:93} INFO - [0m21:36:52  8 of 11 PASS not_null_rsi_calculations_symbol .................................. [[32mPASS[0m in 0.90s]
+[2025-11-25T21:36:52.595+0000] {subprocess.py:93} INFO - [0m21:36:52  9 of 11 START test not_null_staging_table_close_price .......................... [RUN]
+[2025-11-25T21:36:53.252+0000] {subprocess.py:93} INFO - [0m21:36:53  9 of 11 PASS not_null_staging_table_close_price ................................ [[32mPASS[0m in 0.66s]
+[2025-11-25T21:36:53.254+0000] {subprocess.py:93} INFO - [0m21:36:53  10 of 11 START test not_null_staging_table_date ................................ [RUN]
+[2025-11-25T21:36:53.822+0000] {subprocess.py:93} INFO - [0m21:36:53  10 of 11 PASS not_null_staging_table_date ...................................... [[32mPASS[0m in 0.57s]
+[2025-11-25T21:36:53.826+0000] {subprocess.py:93} INFO - [0m21:36:53  11 of 11 START test not_null_staging_table_symbol .............................. [RUN]
+[2025-11-25T21:36:54.447+0000] {subprocess.py:93} INFO - [0m21:36:54  11 of 11 PASS not_null_staging_table_symbol .................................... [[32mPASS[0m in 0.62s]
+[2025-11-25T21:36:54.456+0000] {subprocess.py:93} INFO - [0m21:36:54
+[2025-11-25T21:36:54.457+0000] {subprocess.py:93} INFO - [0m21:36:54  Finished running 11 tests in 0 hours 0 minutes and 10.06 seconds (10.06s).
+[2025-11-25T21:36:54.471+0000] {subprocess.py:93} INFO - [0m21:36:54
+[2025-11-25T21:36:54.472+0000] {subprocess.py:93} INFO - [0m21:36:54  [31mCompleted with 1 error and 0 warnings:[0m
+[2025-11-25T21:36:54.472+0000] {subprocess.py:93} INFO - [0m21:36:54
+[2025-11-25T21:36:54.473+0000] {subprocess.py:93} INFO - [0m21:36:54  [31mFailure in test not_null_rsi_calculations_rsi (models/schema.yml)[0m
+[2025-11-25T21:36:54.473+0000] {subprocess.py:93} INFO - [0m21:36:54    Got 2 results, configured to fail if != 0
+[2025-11-25T21:36:54.474+0000] {subprocess.py:93} INFO - [0m21:36:54
+[2025-11-25T21:36:54.474+0000] {subprocess.py:93} INFO - [0m21:36:54    compiled Code at target/compiled/stock_analytics/models/schema.yml/not_null_rsi_calculations_rsi.sql
+[2025-11-25T21:36:54.474+0000] {subprocess.py:93} INFO - [0m21:36:54
+[2025-11-25T21:36:54.475+0000] {subprocess.py:93} INFO - [0m21:36:54  Done. PASS=10 WARN=0 ERROR=1 SKIP=0 TOTAL=11
+[2025-11-25T21:36:55.195+0000] {subprocess.py:97} INFO - Command exited with return code 1
+[2025-11-25T21:36:55.198+0000] {taskinstance.py:441} INFO - ::group::Post task execution logs
+[2025-11-25T21:36:55.209+0000] {taskinstance.py:2905} ERROR - Task failed with exception
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/taskinstance.py", line 465, in _execute_task
+    result = _execute_callable(context=context, **execute_callable_kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/taskinstance.py", line 432, in _execute_callable
+    return execute_callable(context=context, **execute_callable_kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/baseoperator.py", line 401, in wrapper
+    return func(self, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/operators/bash.py", line 243, in execute
+    raise AirflowException(
+airflow.exceptions.AirflowException: Bash command failed. The command returned a non-zero exit code 1.
+[2025-11-25T21:36:55.214+0000] {taskinstance.py:1206} INFO - Marking task as UP_FOR_RETRY. dag_id=build_dbt, task_id=dbt_test, run_id=manual__2025-11-25T21:36:30.047032+00:00, execution_date=20251125T213630, start_date=20251125T213642, end_date=20251125T213655
+[2025-11-25T21:36:55.229+0000] {standard_task_runner.py:110} ERROR - Failed to execute job 70 for task dbt_test (Bash command failed. The command returned a non-zero exit code 1.; 663)
+[2025-11-25T21:36:55.244+0000] {local_task_job_runner.py:240} INFO - Task exited with return code 1
+[2025-11-25T21:36:55.265+0000] {taskinstance.py:3503} INFO - 0 downstream tasks scheduled from follow-on schedule check
+[2025-11-25T21:36:55.266+0000] {local_task_job_runner.py:222} INFO - ::endgroup::

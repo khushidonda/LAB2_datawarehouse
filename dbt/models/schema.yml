@@ -1,0 +1,71 @@
+version: 2
+
+models:
+
+  # -----------------------------
+  # STAGING TABLE
+  # -----------------------------
+  - name: staging_table
+    description: "Staging table created from RAW.STOCK_PRICES with cleaned column names and data types."
+    columns:
+      - name: symbol
+        description: "Stock symbol"
+        tests:
+          - not_null
+
+      - name: date
+        description: "Date of the stock data"
+        tests:
+          - not_null
+
+      - name: close_price
+        description: "Clean closing price"
+        tests:
+          - not_null
+
+
+  # -----------------------------
+  # MOVING AVERAGES MODEL
+  # -----------------------------
+  - name: moving_averages
+    description: "3-day simple moving average calculated from staging_table."
+    columns:
+      - name: symbol
+        description: "Stock symbol"
+        tests:
+          - not_null
+
+      - name: date
+        description: "Date"
+        tests:
+          - not_null
+
+      - name: close_price
+        description: "Daily close price"
+        tests:
+          - not_null
+
+      - name: sma_3d
+        description: "3-day simple moving average"
+        tests:
+          - not_null
+
+
+  # -----------------------------
+  # RSI MODEL
+  # -----------------------------
+  - name: rsi_calculations
+    description: "RSI (Relative Strength Index)."
+    columns:
+      - name: symbol
+        tests: [not_null]
+      - name: date
+        tests: [not_null]
+      - name: close_price
+        tests: [not_null]
+      - name: rsi
+        tests: [not_null]   # stays the same — Option 3 keeps this
+
+snapshots:
+  - name: stock_prices_snapshot
+    description: "Tracks historical changes in raw stock price data."

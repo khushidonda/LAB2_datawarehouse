@@ -1,0 +1,1 @@
+[2025-11-25T21:49:16.435+0000] {scheduler_job_runner.py:769} ERROR - Executor reports task instance <TaskInstance: build_dbt.dbt_test manual__2025-11-25T21:49:02.755712+00:00 [queued]> finished (failed) although the task says it's queued. (Info: None) Was the task killed externally?
